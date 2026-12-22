@@ -1,0 +1,13 @@
+country_code,country_name,region,geopolitical_risk,logistics_risk,regulatory_risk,country_risk_score
+USA,United States,North America,18,15,20,17.45
+CAN,Canada,North America,12,14,15,13.45
+MEX,Mexico,North America,48,42,40,43.9
+IND,India,Asia,45,38,35,40.05
+CHN,China,Asia,65,48,42,53.3
+DEU,Germany,Europe,15,12,18,14.7
+CHE,Switzerland,Europe,10,10,12,10.5
+IRL,Ireland,Europe,12,15,14,13.55
+JPN,Japan,Asia,18,20,15,17.95
+SGP,Singapore,Asia,15,12,10,12.7
+KOR,South Korea,Asia,28,20,18,22.7
+BRA,Brazil,South America,42,45,38,42.05

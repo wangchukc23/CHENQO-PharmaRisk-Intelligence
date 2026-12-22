@@ -1,0 +1,92 @@
+control,status,details
+Original analytical source fingerprints,PASS,21 sources verified
+01_enterprise_vulnerability.png: PNG format,PASS,
+01_enterprise_vulnerability.png: publication resolution,PASS,3600 x 1800
+01_enterprise_vulnerability.png: non-empty,PASS,
+02_operational_performance.png: PNG format,PASS,
+02_operational_performance.png: publication resolution,PASS,3600 x 2100
+02_operational_performance.png: non-empty,PASS,
+03_monthly_disruption_trend.png: PNG format,PASS,
+03_monthly_disruption_trend.png: publication resolution,PASS,3600 x 2100
+03_monthly_disruption_trend.png: non-empty,PASS,
+04_geographic_procurement_exposure.png: PNG format,PASS,
+04_geographic_procurement_exposure.png: publication resolution,PASS,3600 x 2400
+04_geographic_procurement_exposure.png: non-empty,PASS,
+05_geographic_risk_matrix.png: PNG format,PASS,
+05_geographic_risk_matrix.png: publication resolution,PASS,3600 x 2100
+05_geographic_risk_matrix.png: non-empty,PASS,
+06_supplier_risk_distribution.png: PNG format,PASS,
+06_supplier_risk_distribution.png: publication resolution,PASS,3600 x 2100
+06_supplier_risk_distribution.png: non-empty,PASS,
+07_product_risk_distribution.png: PNG format,PASS,
+07_product_risk_distribution.png: publication resolution,PASS,3600 x 2100
+07_product_risk_distribution.png: non-empty,PASS,
+08_priority_suppliers.png: PNG format,PASS,
+08_priority_suppliers.png: publication resolution,PASS,3600 x 2100
+08_priority_suppliers.png: non-empty,PASS,
+09_priority_products.png: PNG format,PASS,
+09_priority_products.png: publication resolution,PASS,3600 x 2100
+09_priority_products.png: non-empty,PASS,
+10_inventory_vulnerability.png: PNG format,PASS,
+10_inventory_vulnerability.png: publication resolution,PASS,3600 x 2100
+10_inventory_vulnerability.png: non-empty,PASS,
+11_financial_exposure.png: PNG format,PASS,
+11_financial_exposure.png: publication resolution,PASS,3600 x 2100
+11_financial_exposure.png: non-empty,PASS,
+12_scenario_economic_impact.png: PNG format,PASS,
+12_scenario_economic_impact.png: publication resolution,PASS,4200 x 2400
+12_scenario_economic_impact.png: non-empty,PASS,
+13_mitigation_shortage_reduction.png: PNG format,PASS,
+13_mitigation_shortage_reduction.png: publication resolution,PASS,4200 x 2400
+13_mitigation_shortage_reduction.png: non-empty,PASS,
+14_scenario_fulfilment.png: PNG format,PASS,
+14_scenario_fulfilment.png: publication resolution,PASS,3600 x 2100
+14_scenario_fulfilment.png: non-empty,PASS,
+15_predictive_model_performance.png: PNG format,PASS,
+15_predictive_model_performance.png: publication resolution,PASS,3600 x 2100
+15_predictive_model_performance.png: non-empty,PASS,
+16_predictive_feature_importance.png: PNG format,PASS,
+16_predictive_feature_importance.png: publication resolution,PASS,3600 x 2100
+16_predictive_feature_importance.png: non-empty,PASS,
+17_shipment_review_capacity.png: PNG format,PASS,
+17_shipment_review_capacity.png: publication resolution,PASS,3600 x 2100
+17_shipment_review_capacity.png: non-empty,PASS,
+18_risk_dimension_contributions.png: PNG format,PASS,
+18_risk_dimension_contributions.png: publication resolution,PASS,4200 x 2700
+18_risk_dimension_contributions.png: non-empty,PASS,
+Required chart count,PASS,18 / 18
+Chart file uniqueness,PASS,
+Source unchanged: evidence_summary.json,PASS,
+Source unchanged: executive_findings.json,PASS,
+Source unchanged: source_manifest.csv,PASS,
+Source unchanged: executive_kpis.csv,PASS,
+Source unchanged: dataset_summary.json,PASS,
+Source unchanged: database_summary.json,PASS,
+Source unchanged: supplier_risk_assessment.csv,PASS,
+Source unchanged: product_risk_assessment.csv,PASS,
+Source unchanged: country_risk_assessment.csv,PASS,
+Source unchanged: risk_dimension_analysis.csv,PASS,
+Source unchanged: risk_distribution.csv,PASS,
+Source unchanged: risk_assessment_summary.json,PASS,
+Source unchanged: simulation_scenario_summary.csv,PASS,
+Source unchanged: simulation_product_details.csv,PASS,
+Source unchanged: simulation_strategy_comparison.csv,PASS,
+Source unchanged: simulation_recommendations.csv,PASS,
+Source unchanged: simulation_summary.json,PASS,
+Source unchanged: ml_model_performance.csv,PASS,
+Source unchanged: ml_feature_importance.csv,PASS,
+Source unchanged: ml_review_capacity.csv,PASS,
+Source unchanged: ml_risk_distribution.csv,PASS,
+Source unchanged: ml_data_partitions.csv,PASS,
+Source unchanged: ml_model_summary.json,PASS,
+Source unchanged: pharmarisk.duckdb,PASS,
+Source unchanged: 02_monthly_performance.csv,PASS,
+Source unchanged: 03_geographic_risk.csv,PASS,
+Source unchanged: 09_risk_distribution.csv,PASS,
+Source unchanged: 05_supplier_risk_register.csv,PASS,
+Source unchanged: 06_product_risk_register.csv,PASS,
+Source unchanged: 15_economic_strategy_analysis.csv,PASS,
+Source unchanged: 16_predictive_model_performance.csv,PASS,
+Source unchanged: 17_predictive_feature_importance.csv,PASS,
+Source unchanged: 18_review_capacity.csv,PASS,
+Source unchanged: 10_risk_dimension_analysis.csv,PASS,

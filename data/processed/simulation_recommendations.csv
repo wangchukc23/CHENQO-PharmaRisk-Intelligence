@@ -1,0 +1,7 @@
+scenario_name,lowest_cost_strategy,lowest_economic_impact_usd,continuity_priority_strategy,continuity_fulfilment_rate_pct,continuity_shortage_units,continuity_critical_products_with_shortages,continuity_economic_impact_usd
+China Export Restriction,Combined Response,4103831.09,Combined Response,97.89,27444,11,4103831.09
+Germany Production Interruption,Combined Response,392384.97,Combined Response,99.59,3188,2,392384.97
+Global Demand Surge,Emergency Procurement,16562625.73,Emergency Procurement,93.68,139211,15,16562625.73
+Global Logistics Disruption,Emergency Procurement,6784675.65,Emergency Procurement,93.03,60309,11,6784675.65
+India Supply Disruption,Combined Response,2509689.51,Combined Response,97.43,21221,9,2509689.51
+Severe Global Disruption,Emergency Procurement,90226978.99,Emergency Procurement,74.29,758395,19,90226978.99

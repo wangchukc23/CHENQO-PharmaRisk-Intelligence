@@ -1,0 +1,14 @@
+{
+    "project": "CHENQO PharmaRisk Intelligence",
+    "database_engine": "DuckDB",
+    "data_classification": "Synthetic",
+    "database_file": "pharmarisk.duckdb",
+    "business_tables": 6,
+    "analytical_views": 10,
+    "business_records": 16092,
+    "relationships_validated": 9,
+    "validation_controls": 37,
+    "validation_passed": 37,
+    "final_status": "PASS",
+    "database_size_mb": 4.26
+}

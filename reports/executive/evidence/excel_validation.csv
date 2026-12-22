@@ -1,0 +1,118 @@
+control,status
+evidence_summary.json validated,PASS
+markdown_report_summary.json validated,PASS
+pdf_report_summary.json validated,PASS
+Evidence fingerprint: executive_kpis.csv,PASS
+Evidence fingerprint: dataset_summary.json,PASS
+Evidence fingerprint: database_summary.json,PASS
+Evidence fingerprint: supplier_risk_assessment.csv,PASS
+Evidence fingerprint: product_risk_assessment.csv,PASS
+Evidence fingerprint: country_risk_assessment.csv,PASS
+Evidence fingerprint: risk_dimension_analysis.csv,PASS
+Evidence fingerprint: risk_distribution.csv,PASS
+Evidence fingerprint: risk_assessment_summary.json,PASS
+Evidence fingerprint: simulation_scenario_summary.csv,PASS
+Evidence fingerprint: simulation_product_details.csv,PASS
+Evidence fingerprint: simulation_strategy_comparison.csv,PASS
+Evidence fingerprint: simulation_recommendations.csv,PASS
+Evidence fingerprint: simulation_summary.json,PASS
+Evidence fingerprint: ml_model_performance.csv,PASS
+Evidence fingerprint: ml_feature_importance.csv,PASS
+Evidence fingerprint: ml_review_capacity.csv,PASS
+Evidence fingerprint: ml_risk_distribution.csv,PASS
+Evidence fingerprint: ml_data_partitions.csv,PASS
+Evidence fingerprint: ml_model_summary.json,PASS
+Evidence fingerprint: pharmarisk.duckdb,PASS
+Enterprise Performance source structure,PASS
+Monthly Performance source structure,PASS
+Geographic Risk source structure,PASS
+Country Exposure source structure,PASS
+Supplier Risk Register source structure,PASS
+Product Risk Register source structure,PASS
+Priority Suppliers source structure,PASS
+Priority Products source structure,PASS
+Risk Distribution source structure,PASS
+Risk Dimensions source structure,PASS
+Inventory Vulnerability source structure,PASS
+Simulation Scenarios source structure,PASS
+Strategy Comparison source structure,PASS
+Recommended Strategies source structure,PASS
+Economic Strategy Analysis source structure,PASS
+Predictive Performance source structure,PASS
+Feature Importance source structure,PASS
+Review Capacity source structure,PASS
+Predictive Risk source structure,PASS
+Data Partitions source structure,PASS
+Financial Exposure source structure,PASS
+25 worksheets,PASS
+Enterprise Performance round-trip values,PASS
+Monthly Performance round-trip values,PASS
+Geographic Risk round-trip values,PASS
+Country Exposure round-trip values,PASS
+Supplier Risk Register round-trip values,PASS
+Product Risk Register round-trip values,PASS
+Priority Suppliers round-trip values,PASS
+Priority Products round-trip values,PASS
+Risk Distribution round-trip values,PASS
+Risk Dimensions round-trip values,PASS
+Inventory Vulnerability round-trip values,PASS
+Simulation Scenarios round-trip values,PASS
+Strategy Comparison round-trip values,PASS
+Recommended Strategies round-trip values,PASS
+Economic Strategy Analysis round-trip values,PASS
+Predictive Performance round-trip values,PASS
+Feature Importance round-trip values,PASS
+Review Capacity round-trip values,PASS
+Predictive Risk round-trip values,PASS
+Data Partitions round-trip values,PASS
+Financial Exposure round-trip values,PASS
+Native charts,PASS
+Savings formula,PASS
+Source unchanged: executive_findings.json,PASS
+Source unchanged: evidence_summary.json,PASS
+Source unchanged: markdown_report_summary.json,PASS
+Source unchanged: pdf_report_summary.json,PASS
+Source unchanged: source_manifest.csv,PASS
+Source unchanged: executive_kpis.csv,PASS
+Source unchanged: dataset_summary.json,PASS
+Source unchanged: database_summary.json,PASS
+Source unchanged: supplier_risk_assessment.csv,PASS
+Source unchanged: product_risk_assessment.csv,PASS
+Source unchanged: country_risk_assessment.csv,PASS
+Source unchanged: risk_dimension_analysis.csv,PASS
+Source unchanged: risk_distribution.csv,PASS
+Source unchanged: risk_assessment_summary.json,PASS
+Source unchanged: simulation_scenario_summary.csv,PASS
+Source unchanged: simulation_product_details.csv,PASS
+Source unchanged: simulation_strategy_comparison.csv,PASS
+Source unchanged: simulation_recommendations.csv,PASS
+Source unchanged: simulation_summary.json,PASS
+Source unchanged: ml_model_performance.csv,PASS
+Source unchanged: ml_feature_importance.csv,PASS
+Source unchanged: ml_review_capacity.csv,PASS
+Source unchanged: ml_risk_distribution.csv,PASS
+Source unchanged: ml_data_partitions.csv,PASS
+Source unchanged: ml_model_summary.json,PASS
+Source unchanged: pharmarisk.duckdb,PASS
+Source unchanged: 01_enterprise_performance.csv,PASS
+Source unchanged: 02_monthly_performance.csv,PASS
+Source unchanged: 03_geographic_risk.csv,PASS
+Source unchanged: 04_country_exposure.csv,PASS
+Source unchanged: 05_supplier_risk_register.csv,PASS
+Source unchanged: 06_product_risk_register.csv,PASS
+Source unchanged: 07_priority_suppliers.csv,PASS
+Source unchanged: 08_priority_products.csv,PASS
+Source unchanged: 09_risk_distribution.csv,PASS
+Source unchanged: 10_risk_dimension_analysis.csv,PASS
+Source unchanged: 11_inventory_vulnerability.csv,PASS
+Source unchanged: 12_simulation_scenarios.csv,PASS
+Source unchanged: 13_strategy_comparison.csv,PASS
+Source unchanged: 14_recommended_strategies.csv,PASS
+Source unchanged: 15_economic_strategy_analysis.csv,PASS
+Source unchanged: 16_predictive_model_performance.csv,PASS
+Source unchanged: 17_predictive_feature_importance.csv,PASS
+Source unchanged: 18_review_capacity.csv,PASS
+Source unchanged: 19_predictive_risk_distribution.csv,PASS
+Source unchanged: 20_predictive_data_partitions.csv,PASS
+Source unchanged: 21_financial_exposure.csv,PASS
+Final workbook readable,PASS

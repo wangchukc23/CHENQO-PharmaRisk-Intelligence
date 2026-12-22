@@ -1,0 +1,16 @@
+{
+    "project": "CHENQO PharmaRisk Intelligence",
+    "stage": "09F.4",
+    "run_id": "20261221_223320_736655",
+    "classification": "Synthetic demonstration data",
+    "required_charts": 18,
+    "generated_charts": 18,
+    "published_charts": 18,
+    "controls_assessed": 91,
+    "controls_passed": 91,
+    "controls_failed": 0,
+    "technical_validation_passed": true,
+    "manual_visual_review_completed": false,
+    "requested_dpi": 300,
+    "archive": "D:\\Academic\\Project\\CHENQO_PharmaRisk\\reports\\validation\\Stage09F4_20261221_223320_736655"
+}

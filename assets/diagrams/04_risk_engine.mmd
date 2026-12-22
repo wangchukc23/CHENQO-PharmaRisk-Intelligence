@@ -1,0 +1,95 @@
+﻿flowchart TD
+
+    subgraph INPUT["01 - RISK INPUTS"]
+        A["Supplier Performance Data"]
+        B["Country Risk Indicators"]
+        C["Product and Contract Data"]
+        D["Inventory and Demand Data"]
+    end
+
+    subgraph SUPPLIER["02 - SUPPLIER RISK MODEL"]
+        E["Delivery Risk - 25%"]
+        F["Geographic Risk - 20%"]
+        G["Compliance Risk - 20%"]
+        H["Financial Risk - 15%"]
+        I["Quality Risk - 10%"]
+        J["Lead Time Risk - 10%"]
+
+        K["Normalize Risk Dimensions to 0-100"]
+        L["Weighted Supplier Risk Score"]
+
+        E & F & G & H & I & J --> K
+        K --> L
+    end
+
+    subgraph PRODUCT["03 - PRODUCT VULNERABILITY MODEL"]
+        M["Supplier Risk - 30%"]
+        N["Supplier Concentration Risk - 20%"]
+        O["Inventory Risk - 25%"]
+        P["Product Criticality Risk - 15%"]
+        Q["Cold Chain Risk - 10%"]
+
+        R["Normalize Risk Dimensions to 0-100"]
+        S["Weighted Product Risk Score"]
+
+        M & N & O & P & Q --> R
+        R --> S
+    end
+
+    subgraph ENTERPRISE["04 - ENTERPRISE RISK AGGREGATION"]
+        T["Monthly Demand Value Weights"]
+        U["Enterprise PSCVI Score"]
+        T --> U
+    end
+
+    subgraph CLASSIFICATION["05 - RISK CLASSIFICATION"]
+        V["Low: 0 to below 25"]
+        W["Moderate: 25 to below 50"]
+        X["High: 50 to below 75"]
+        Y["Critical: 75 to 100"]
+    end
+
+    subgraph DECISION["06 - DECISION SUPPORT"]
+        Z["Supplier Risk Register"]
+        AA["Product Risk Register"]
+        AB["Primary Risk Drivers"]
+        AC["Risk Prioritization"]
+        AD["Recommended Mitigation Actions"]
+    end
+
+    A --> E & G & H & I & J
+    B --> F
+
+    L --> M
+    C --> M & N & P & Q
+    D --> O & T
+
+    S --> U
+
+    L & S & U --> CLASSIFICATION
+
+    L --> Z
+    S --> AA
+    Z & AA --> AB
+    CLASSIFICATION --> AC
+    AB & AC --> AD
+
+    classDef input fill:#E0F2FE,stroke:#0369A1,color:#102B40
+    classDef dimension fill:#DBEAFE,stroke:#2563EB,color:#102B40
+    classDef process fill:#CCFBF1,stroke:#168B91,color:#102B40
+    classDef score fill:#102B40,stroke:#168B91,color:#FFFFFF
+    classDef low fill:#DCFCE7,stroke:#16A34A,color:#166534
+    classDef moderate fill:#FEF3C7,stroke:#D4A017,color:#92400E
+    classDef high fill:#FFEDD5,stroke:#EA580C,color:#9A3412
+    classDef critical fill:#FEE2E2,stroke:#DC2626,color:#991B1B
+    classDef output fill:#F1F5F9,stroke:#64748B,color:#102B40
+
+    class A,B,C,D input
+    class E,F,G,H,I,J,M,N,O,P,Q dimension
+    class K,R,T process
+    class L,S,U score
+    class V low
+    class W moderate
+    class X high
+    class Y critical
+    class Z,AA,AB,AC,AD output

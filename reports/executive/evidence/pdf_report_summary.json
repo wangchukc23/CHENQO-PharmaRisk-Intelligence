@@ -1,0 +1,20 @@
+{
+    "project": "CHENQO PharmaRisk Intelligence",
+    "stage": "09F.6",
+    "run_id": "20261222_164628_605559",
+    "pdf_published": true,
+    "pdf_pages": 31,
+    "pdf_bytes": 4794511,
+    "principal_sections": 16,
+    "executive_charts": 18,
+    "dashboard_screenshots": 8,
+    "controls_assessed": 64,
+    "controls_passed": 64,
+    "controls_failed": 0,
+    "technical_validation_passed": true,
+    "manual_visual_review_completed": false,
+    "independent_pdf_rendering_verified": false,
+    "data_classification": "Synthetic demonstration data",
+    "pdf_sha256": "32f4b4e1d63d628fad3a443e6012595b01412f2c46d689194006eec3ded02448",
+    "archive": "D:\\Academic\\Project\\CHENQO_PharmaRisk\\reports\\validation\\Stage09F6_20261222_164628_605559"
+}

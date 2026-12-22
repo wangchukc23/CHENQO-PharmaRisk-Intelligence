@@ -1,0 +1,209 @@
+control,status
+Product coverage,PASS
+Supplier coverage,PASS
+Contract coverage,PASS
+Product identifier uniqueness,PASS
+Contract allocation reconciliation,PASS
+India Supply Disruption | No Mitigation: product coverage,PASS
+India Supply Disruption | No Mitigation: nonnegative shortages,PASS
+India Supply Disruption | No Mitigation: exposure bounds,PASS
+India Supply Disruption | No Mitigation: demand reconciliation,PASS
+India Supply Disruption | No Mitigation: mitigation reconciliation,PASS
+India Supply Disruption | No Mitigation: recovery bounds,PASS
+India Supply Disruption | No Mitigation: fulfilment bounds,PASS
+India Supply Disruption | No Mitigation: economic impact reconciliation,PASS
+India Supply Disruption | Alternative Sourcing: product coverage,PASS
+India Supply Disruption | Alternative Sourcing: nonnegative shortages,PASS
+India Supply Disruption | Alternative Sourcing: exposure bounds,PASS
+India Supply Disruption | Alternative Sourcing: demand reconciliation,PASS
+India Supply Disruption | Alternative Sourcing: mitigation reconciliation,PASS
+India Supply Disruption | Alternative Sourcing: recovery bounds,PASS
+India Supply Disruption | Alternative Sourcing: fulfilment bounds,PASS
+India Supply Disruption | Alternative Sourcing: economic impact reconciliation,PASS
+India Supply Disruption | Emergency Procurement: product coverage,PASS
+India Supply Disruption | Emergency Procurement: nonnegative shortages,PASS
+India Supply Disruption | Emergency Procurement: exposure bounds,PASS
+India Supply Disruption | Emergency Procurement: demand reconciliation,PASS
+India Supply Disruption | Emergency Procurement: mitigation reconciliation,PASS
+India Supply Disruption | Emergency Procurement: recovery bounds,PASS
+India Supply Disruption | Emergency Procurement: fulfilment bounds,PASS
+India Supply Disruption | Emergency Procurement: economic impact reconciliation,PASS
+India Supply Disruption | Combined Response: product coverage,PASS
+India Supply Disruption | Combined Response: nonnegative shortages,PASS
+India Supply Disruption | Combined Response: exposure bounds,PASS
+India Supply Disruption | Combined Response: demand reconciliation,PASS
+India Supply Disruption | Combined Response: mitigation reconciliation,PASS
+India Supply Disruption | Combined Response: recovery bounds,PASS
+India Supply Disruption | Combined Response: fulfilment bounds,PASS
+India Supply Disruption | Combined Response: economic impact reconciliation,PASS
+China Export Restriction | No Mitigation: product coverage,PASS
+China Export Restriction | No Mitigation: nonnegative shortages,PASS
+China Export Restriction | No Mitigation: exposure bounds,PASS
+China Export Restriction | No Mitigation: demand reconciliation,PASS
+China Export Restriction | No Mitigation: mitigation reconciliation,PASS
+China Export Restriction | No Mitigation: recovery bounds,PASS
+China Export Restriction | No Mitigation: fulfilment bounds,PASS
+China Export Restriction | No Mitigation: economic impact reconciliation,PASS
+China Export Restriction | Alternative Sourcing: product coverage,PASS
+China Export Restriction | Alternative Sourcing: nonnegative shortages,PASS
+China Export Restriction | Alternative Sourcing: exposure bounds,PASS
+China Export Restriction | Alternative Sourcing: demand reconciliation,PASS
+China Export Restriction | Alternative Sourcing: mitigation reconciliation,PASS
+China Export Restriction | Alternative Sourcing: recovery bounds,PASS
+China Export Restriction | Alternative Sourcing: fulfilment bounds,PASS
+China Export Restriction | Alternative Sourcing: economic impact reconciliation,PASS
+China Export Restriction | Emergency Procurement: product coverage,PASS
+China Export Restriction | Emergency Procurement: nonnegative shortages,PASS
+China Export Restriction | Emergency Procurement: exposure bounds,PASS
+China Export Restriction | Emergency Procurement: demand reconciliation,PASS
+China Export Restriction | Emergency Procurement: mitigation reconciliation,PASS
+China Export Restriction | Emergency Procurement: recovery bounds,PASS
+China Export Restriction | Emergency Procurement: fulfilment bounds,PASS
+China Export Restriction | Emergency Procurement: economic impact reconciliation,PASS
+China Export Restriction | Combined Response: product coverage,PASS
+China Export Restriction | Combined Response: nonnegative shortages,PASS
+China Export Restriction | Combined Response: exposure bounds,PASS
+China Export Restriction | Combined Response: demand reconciliation,PASS
+China Export Restriction | Combined Response: mitigation reconciliation,PASS
+China Export Restriction | Combined Response: recovery bounds,PASS
+China Export Restriction | Combined Response: fulfilment bounds,PASS
+China Export Restriction | Combined Response: economic impact reconciliation,PASS
+Germany Production Interruption | No Mitigation: product coverage,PASS
+Germany Production Interruption | No Mitigation: nonnegative shortages,PASS
+Germany Production Interruption | No Mitigation: exposure bounds,PASS
+Germany Production Interruption | No Mitigation: demand reconciliation,PASS
+Germany Production Interruption | No Mitigation: mitigation reconciliation,PASS
+Germany Production Interruption | No Mitigation: recovery bounds,PASS
+Germany Production Interruption | No Mitigation: fulfilment bounds,PASS
+Germany Production Interruption | No Mitigation: economic impact reconciliation,PASS
+Germany Production Interruption | Alternative Sourcing: product coverage,PASS
+Germany Production Interruption | Alternative Sourcing: nonnegative shortages,PASS
+Germany Production Interruption | Alternative Sourcing: exposure bounds,PASS
+Germany Production Interruption | Alternative Sourcing: demand reconciliation,PASS
+Germany Production Interruption | Alternative Sourcing: mitigation reconciliation,PASS
+Germany Production Interruption | Alternative Sourcing: recovery bounds,PASS
+Germany Production Interruption | Alternative Sourcing: fulfilment bounds,PASS
+Germany Production Interruption | Alternative Sourcing: economic impact reconciliation,PASS
+Germany Production Interruption | Emergency Procurement: product coverage,PASS
+Germany Production Interruption | Emergency Procurement: nonnegative shortages,PASS
+Germany Production Interruption | Emergency Procurement: exposure bounds,PASS
+Germany Production Interruption | Emergency Procurement: demand reconciliation,PASS
+Germany Production Interruption | Emergency Procurement: mitigation reconciliation,PASS
+Germany Production Interruption | Emergency Procurement: recovery bounds,PASS
+Germany Production Interruption | Emergency Procurement: fulfilment bounds,PASS
+Germany Production Interruption | Emergency Procurement: economic impact reconciliation,PASS
+Germany Production Interruption | Combined Response: product coverage,PASS
+Germany Production Interruption | Combined Response: nonnegative shortages,PASS
+Germany Production Interruption | Combined Response: exposure bounds,PASS
+Germany Production Interruption | Combined Response: demand reconciliation,PASS
+Germany Production Interruption | Combined Response: mitigation reconciliation,PASS
+Germany Production Interruption | Combined Response: recovery bounds,PASS
+Germany Production Interruption | Combined Response: fulfilment bounds,PASS
+Germany Production Interruption | Combined Response: economic impact reconciliation,PASS
+Global Logistics Disruption | No Mitigation: product coverage,PASS
+Global Logistics Disruption | No Mitigation: nonnegative shortages,PASS
+Global Logistics Disruption | No Mitigation: exposure bounds,PASS
+Global Logistics Disruption | No Mitigation: demand reconciliation,PASS
+Global Logistics Disruption | No Mitigation: mitigation reconciliation,PASS
+Global Logistics Disruption | No Mitigation: recovery bounds,PASS
+Global Logistics Disruption | No Mitigation: fulfilment bounds,PASS
+Global Logistics Disruption | No Mitigation: economic impact reconciliation,PASS
+Global Logistics Disruption | Alternative Sourcing: product coverage,PASS
+Global Logistics Disruption | Alternative Sourcing: nonnegative shortages,PASS
+Global Logistics Disruption | Alternative Sourcing: exposure bounds,PASS
+Global Logistics Disruption | Alternative Sourcing: demand reconciliation,PASS
+Global Logistics Disruption | Alternative Sourcing: mitigation reconciliation,PASS
+Global Logistics Disruption | Alternative Sourcing: recovery bounds,PASS
+Global Logistics Disruption | Alternative Sourcing: fulfilment bounds,PASS
+Global Logistics Disruption | Alternative Sourcing: economic impact reconciliation,PASS
+Global Logistics Disruption | Emergency Procurement: product coverage,PASS
+Global Logistics Disruption | Emergency Procurement: nonnegative shortages,PASS
+Global Logistics Disruption | Emergency Procurement: exposure bounds,PASS
+Global Logistics Disruption | Emergency Procurement: demand reconciliation,PASS
+Global Logistics Disruption | Emergency Procurement: mitigation reconciliation,PASS
+Global Logistics Disruption | Emergency Procurement: recovery bounds,PASS
+Global Logistics Disruption | Emergency Procurement: fulfilment bounds,PASS
+Global Logistics Disruption | Emergency Procurement: economic impact reconciliation,PASS
+Global Logistics Disruption | Combined Response: product coverage,PASS
+Global Logistics Disruption | Combined Response: nonnegative shortages,PASS
+Global Logistics Disruption | Combined Response: exposure bounds,PASS
+Global Logistics Disruption | Combined Response: demand reconciliation,PASS
+Global Logistics Disruption | Combined Response: mitigation reconciliation,PASS
+Global Logistics Disruption | Combined Response: recovery bounds,PASS
+Global Logistics Disruption | Combined Response: fulfilment bounds,PASS
+Global Logistics Disruption | Combined Response: economic impact reconciliation,PASS
+Global Demand Surge | No Mitigation: product coverage,PASS
+Global Demand Surge | No Mitigation: nonnegative shortages,PASS
+Global Demand Surge | No Mitigation: exposure bounds,PASS
+Global Demand Surge | No Mitigation: demand reconciliation,PASS
+Global Demand Surge | No Mitigation: mitigation reconciliation,PASS
+Global Demand Surge | No Mitigation: recovery bounds,PASS
+Global Demand Surge | No Mitigation: fulfilment bounds,PASS
+Global Demand Surge | No Mitigation: economic impact reconciliation,PASS
+Global Demand Surge | Alternative Sourcing: product coverage,PASS
+Global Demand Surge | Alternative Sourcing: nonnegative shortages,PASS
+Global Demand Surge | Alternative Sourcing: exposure bounds,PASS
+Global Demand Surge | Alternative Sourcing: demand reconciliation,PASS
+Global Demand Surge | Alternative Sourcing: mitigation reconciliation,PASS
+Global Demand Surge | Alternative Sourcing: recovery bounds,PASS
+Global Demand Surge | Alternative Sourcing: fulfilment bounds,PASS
+Global Demand Surge | Alternative Sourcing: economic impact reconciliation,PASS
+Global Demand Surge | Emergency Procurement: product coverage,PASS
+Global Demand Surge | Emergency Procurement: nonnegative shortages,PASS
+Global Demand Surge | Emergency Procurement: exposure bounds,PASS
+Global Demand Surge | Emergency Procurement: demand reconciliation,PASS
+Global Demand Surge | Emergency Procurement: mitigation reconciliation,PASS
+Global Demand Surge | Emergency Procurement: recovery bounds,PASS
+Global Demand Surge | Emergency Procurement: fulfilment bounds,PASS
+Global Demand Surge | Emergency Procurement: economic impact reconciliation,PASS
+Global Demand Surge | Combined Response: product coverage,PASS
+Global Demand Surge | Combined Response: nonnegative shortages,PASS
+Global Demand Surge | Combined Response: exposure bounds,PASS
+Global Demand Surge | Combined Response: demand reconciliation,PASS
+Global Demand Surge | Combined Response: mitigation reconciliation,PASS
+Global Demand Surge | Combined Response: recovery bounds,PASS
+Global Demand Surge | Combined Response: fulfilment bounds,PASS
+Global Demand Surge | Combined Response: economic impact reconciliation,PASS
+Severe Global Disruption | No Mitigation: product coverage,PASS
+Severe Global Disruption | No Mitigation: nonnegative shortages,PASS
+Severe Global Disruption | No Mitigation: exposure bounds,PASS
+Severe Global Disruption | No Mitigation: demand reconciliation,PASS
+Severe Global Disruption | No Mitigation: mitigation reconciliation,PASS
+Severe Global Disruption | No Mitigation: recovery bounds,PASS
+Severe Global Disruption | No Mitigation: fulfilment bounds,PASS
+Severe Global Disruption | No Mitigation: economic impact reconciliation,PASS
+Severe Global Disruption | Alternative Sourcing: product coverage,PASS
+Severe Global Disruption | Alternative Sourcing: nonnegative shortages,PASS
+Severe Global Disruption | Alternative Sourcing: exposure bounds,PASS
+Severe Global Disruption | Alternative Sourcing: demand reconciliation,PASS
+Severe Global Disruption | Alternative Sourcing: mitigation reconciliation,PASS
+Severe Global Disruption | Alternative Sourcing: recovery bounds,PASS
+Severe Global Disruption | Alternative Sourcing: fulfilment bounds,PASS
+Severe Global Disruption | Alternative Sourcing: economic impact reconciliation,PASS
+Severe Global Disruption | Emergency Procurement: product coverage,PASS
+Severe Global Disruption | Emergency Procurement: nonnegative shortages,PASS
+Severe Global Disruption | Emergency Procurement: exposure bounds,PASS
+Severe Global Disruption | Emergency Procurement: demand reconciliation,PASS
+Severe Global Disruption | Emergency Procurement: mitigation reconciliation,PASS
+Severe Global Disruption | Emergency Procurement: recovery bounds,PASS
+Severe Global Disruption | Emergency Procurement: fulfilment bounds,PASS
+Severe Global Disruption | Emergency Procurement: economic impact reconciliation,PASS
+Severe Global Disruption | Combined Response: product coverage,PASS
+Severe Global Disruption | Combined Response: nonnegative shortages,PASS
+Severe Global Disruption | Combined Response: exposure bounds,PASS
+Severe Global Disruption | Combined Response: demand reconciliation,PASS
+Severe Global Disruption | Combined Response: mitigation reconciliation,PASS
+Severe Global Disruption | Combined Response: recovery bounds,PASS
+Severe Global Disruption | Combined Response: fulfilment bounds,PASS
+Severe Global Disruption | Combined Response: economic impact reconciliation,PASS
+Scenario count,PASS
+Strategy count,PASS
+Scenario-strategy coverage,PASS
+Product-level simulation coverage,PASS
+Recommendation coverage,PASS
+Nonnegative shortage reduction,PASS
+Baseline mitigation cost,PASS
+Zero disruption supply loss,PASS
+Zero disruption shortage,PASS
+Zero disruption economic impact,PASS
+Global alternative sourcing restriction,PASS

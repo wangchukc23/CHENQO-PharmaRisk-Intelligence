@@ -1,0 +1,167 @@
+control,status,details
+executive_kpis.csv: available,PASS,
+executive_kpis.csv: non-empty,PASS,383 bytes
+dataset_summary.json: available,PASS,
+dataset_summary.json: non-empty,PASS,996 bytes
+database_summary.json: available,PASS,
+database_summary.json: non-empty,PASS,416 bytes
+supplier_risk_assessment.csv: available,PASS,
+supplier_risk_assessment.csv: non-empty,PASS,"44,969 bytes"
+product_risk_assessment.csv: available,PASS,
+product_risk_assessment.csv: non-empty,PASS,"20,340 bytes"
+country_risk_assessment.csv: available,PASS,
+country_risk_assessment.csv: non-empty,PASS,"1,108 bytes"
+risk_dimension_analysis.csv: available,PASS,
+risk_dimension_analysis.csv: non-empty,PASS,692 bytes
+risk_distribution.csv: available,PASS,
+risk_distribution.csv: non-empty,PASS,92 bytes
+risk_assessment_summary.json: available,PASS,
+risk_assessment_summary.json: non-empty,PASS,"1,412 bytes"
+simulation_scenario_summary.csv: available,PASS,
+simulation_scenario_summary.csv: non-empty,PASS,"4,248 bytes"
+simulation_product_details.csv: available,PASS,
+simulation_product_details.csv: non-empty,PASS,"443,946 bytes"
+simulation_strategy_comparison.csv: available,PASS,
+simulation_strategy_comparison.csv: non-empty,PASS,"5,404 bytes"
+simulation_recommendations.csv: available,PASS,
+simulation_recommendations.csv: non-empty,PASS,847 bytes
+simulation_summary.json: available,PASS,
+simulation_summary.json: non-empty,PASS,599 bytes
+ml_model_performance.csv: available,PASS,
+ml_model_performance.csv: non-empty,PASS,656 bytes
+ml_feature_importance.csv: available,PASS,
+ml_feature_importance.csv: non-empty,PASS,"1,415 bytes"
+ml_review_capacity.csv: available,PASS,
+ml_review_capacity.csv: non-empty,PASS,309 bytes
+ml_risk_distribution.csv: available,PASS,
+ml_risk_distribution.csv: non-empty,PASS,224 bytes
+ml_data_partitions.csv: available,PASS,
+ml_data_partitions.csv: non-empty,PASS,224 bytes
+ml_model_summary.json: available,PASS,
+ml_model_summary.json: non-empty,PASS,"1,057 bytes"
+Analytical database available,PASS,
+executive_kpis.csv: readable,PASS,1 records
+dataset_summary.json: readable JSON,PASS,
+database_summary.json: readable JSON,PASS,
+supplier_risk_assessment.csv: readable,PASS,120 records
+product_risk_assessment.csv: readable,PASS,60 records
+country_risk_assessment.csv: readable,PASS,12 records
+risk_dimension_analysis.csv: readable,PASS,11 records
+risk_distribution.csv: readable,PASS,4 records
+risk_assessment_summary.json: readable JSON,PASS,
+simulation_scenario_summary.csv: readable,PASS,24 records
+simulation_product_details.csv: readable,PASS,"1,440 records"
+simulation_strategy_comparison.csv: readable,PASS,24 records
+simulation_recommendations.csv: readable,PASS,6 records
+simulation_summary.json: readable JSON,PASS,
+ml_model_performance.csv: readable,PASS,4 records
+ml_feature_importance.csv: readable,PASS,16 records
+ml_review_capacity.csv: readable,PASS,5 records
+ml_risk_distribution.csv: readable,PASS,3 records
+ml_data_partitions.csv: readable,PASS,3 records
+ml_model_summary.json: readable JSON,PASS,
+Executive KPI record count,PASS,
+KPI reconciliation: total_suppliers,PASS,
+KPI reconciliation: total_products,PASS,
+KPI reconciliation: supplier_countries,PASS,
+KPI reconciliation: total_shipments,PASS,
+KPI reconciliation: disrupted_shipments,PASS,
+KPI reconciliation: disruption_rate_pct,PASS,
+KPI reconciliation: on_time_delivery_pct,PASS,
+KPI reconciliation: average_delay_days,PASS,
+KPI reconciliation: total_shipment_value_usd,PASS,
+KPI reconciliation: total_freight_cost_usd,PASS,
+KPI reconciliation: total_ordered_units,PASS,
+KPI reconciliation: total_received_units,PASS,
+KPI reconciliation: shipment_fill_rate_pct,PASS,
+KPI reconciliation: total_shortage_units,PASS,
+Independent database KPI: total_suppliers,PASS,
+Independent database KPI: total_products,PASS,
+Independent database KPI: total_shipments,PASS,
+Independent database KPI: supplier_countries,PASS,
+Independent database KPI: disrupted_shipments,PASS,
+Independent database KPI: total_shortage_units,PASS,
+Independent database KPI: total_shipment_value_usd,PASS,
+Monthly shipment count reconciliation,PASS,
+Monthly disruption reconciliation,PASS,
+Country risk assessment: required columns,PASS,All available
+Country identifiers unique,PASS,
+Country exposure totals 100 percent,PASS,
+Country supplier counts reconcile,PASS,
+Country shipment value reconciliation,PASS,
+Supplier register count,PASS,
+Product register count,PASS,
+Supplier identifiers unique,PASS,
+Product identifiers unique,PASS,
+Supplier risk score bounds,PASS,
+Product risk score bounds,PASS,
+Supplier risk band consistency,PASS,
+Product risk band consistency,PASS,
+Positive enterprise weighting denominator,PASS,
+Supplier risk distribution reconciles,PASS,
+Product risk distribution reconciles,PASS,
+Latest inventory product count,PASS,
+Scenario count,PASS,
+Mitigation strategy count,PASS,
+Scenario-strategy evaluations,PASS,
+Unique scenario-strategy combinations,PASS,
+Product-level simulation evaluations,PASS,
+Unique product-level evaluations,PASS,
+Simulation reconciliation coverage,PASS,
+Simulation aggregate: scenario_demand_units,PASS,
+Simulation aggregate: supply_loss_units,PASS,
+Simulation aggregate: pre_mitigation_shortage_units,PASS,
+Simulation aggregate: final_shortage_units,PASS,
+Simulation aggregate: revenue_exposure_usd,PASS,
+Simulation aggregate: lost_contribution_margin_usd,PASS,
+Simulation aggregate: mitigation_cost_usd,PASS,
+Simulation aggregate: total_economic_impact_usd,PASS,
+Simulation aggregate: net_mitigation_benefit_usd,PASS,
+Simulation economic impact identity,PASS,
+Simulation shortage bounds,PASS,
+Simulation fulfilment bounds,PASS,
+Simulation fulfilment reconciliation,PASS,
+Baseline coverage,PASS,
+Recommendation coverage,PASS,
+Lowest economic impact reconciliation,PASS,
+Validation model count,PASS,
+Held-out model count,PASS,
+Predictive metric bounds: accuracy,PASS,
+Predictive metric bounds: precision,PASS,
+Predictive metric bounds: recall,PASS,
+Predictive metric bounds: f1_score,PASS,
+Predictive metric bounds: roc_auc,PASS,
+Predictive metric bounds: pr_auc,PASS,
+Predictive metric bounds: brier_score,PASS,
+Predictive risk distribution coverage,PASS,
+Review capacity within test population,PASS,
+Champion confusion matrix coverage,PASS,
+Champion actual disruption count,PASS,
+Champion accuracy reconciliation,PASS,
+Champion precision reconciliation,PASS,
+Champion recall reconciliation,PASS,
+Financial exposure product coverage,PASS,
+Financial procurement reconciliation,PASS,
+Financial disruption count reconciliation,PASS,
+Financial exposure non-negative,PASS,
+Source unchanged: executive_kpis.csv,PASS,
+Source unchanged: dataset_summary.json,PASS,
+Source unchanged: database_summary.json,PASS,
+Source unchanged: supplier_risk_assessment.csv,PASS,
+Source unchanged: product_risk_assessment.csv,PASS,
+Source unchanged: country_risk_assessment.csv,PASS,
+Source unchanged: risk_dimension_analysis.csv,PASS,
+Source unchanged: risk_distribution.csv,PASS,
+Source unchanged: risk_assessment_summary.json,PASS,
+Source unchanged: simulation_scenario_summary.csv,PASS,
+Source unchanged: simulation_product_details.csv,PASS,
+Source unchanged: simulation_strategy_comparison.csv,PASS,
+Source unchanged: simulation_recommendations.csv,PASS,
+Source unchanged: simulation_summary.json,PASS,
+Source unchanged: ml_model_performance.csv,PASS,
+Source unchanged: ml_feature_importance.csv,PASS,
+Source unchanged: ml_review_capacity.csv,PASS,
+Source unchanged: ml_risk_distribution.csv,PASS,
+Source unchanged: ml_data_partitions.csv,PASS,
+Source unchanged: ml_model_summary.json,PASS,
+Source unchanged: pharmarisk.duckdb,PASS,

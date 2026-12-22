@@ -1,0 +1,6 @@
+review_capacity_pct,shipments_reviewed,disruptions_identified,disruption_capture_rate_pct,review_precision_pct,average_predicted_probability
+1.0,24,10,2.46,41.67,0.308015
+5.0,118,25,6.14,21.19,0.279471
+10.0,235,58,14.25,24.68,0.266119
+20.0,470,114,28.01,24.26,0.248548
+30.0,705,170,41.77,24.11,0.234106

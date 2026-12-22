@@ -1,0 +1,116 @@
+﻿flowchart TD
+
+    subgraph SOURCE["01 - MACHINE LEARNING DATA SOURCE"]
+        A["15,000 Historical Synthetic Shipments"]
+        B["DuckDB Prediction Dataset"]
+        C["16 Pre-Shipment Predictor Variables"]
+        D["Binary Disruption Target"]
+
+        A --> B
+        B --> C & D
+    end
+
+    subgraph PARTITION["02 - CHRONOLOGICAL DATA PARTITIONING"]
+        E["Sort Records by Order Date"]
+        F["Training Set - 9,618 Records"]
+        G["Validation Set - 1,595 Records"]
+        H["Held-Out Test Set - 2,347 Records"]
+        I["Exclude 1,440 Records with Unavailable Outcomes"]
+
+        E --> F & G & H & I
+    end
+
+    subgraph PREPROCESS["03 - PREPROCESSING PIPELINE"]
+        J["Numerical Feature Imputation"]
+        K["Numerical Feature Scaling"]
+        L["Categorical Feature Imputation"]
+        M["One-Hot Encoding"]
+        N["Scikit-Learn Preprocessing Pipeline"]
+
+        J --> K --> N
+        L --> M --> N
+    end
+
+    subgraph TRAINING["04 - MODEL DEVELOPMENT"]
+        O["Logistic Regression"]
+        P["Random Forest Classifier"]
+        Q["Validation Probability Predictions"]
+
+        O & P --> Q
+    end
+
+    subgraph SELECTION["05 - MODEL SELECTION"]
+        R["Validation F1 Threshold Optimization"]
+        S["Compare Validation Average Precision"]
+        T["ROC-AUC as Secondary Criterion"]
+        U["Select Champion Model"]
+        V["Logistic Regression Champion"]
+
+        R & S & T --> U
+        U --> V
+    end
+
+    subgraph EVALUATION["06 - INDEPENDENT TEST EVALUATION"]
+        W["Accuracy and Balanced Accuracy"]
+        X["Precision, Recall and F1"]
+        Y["ROC-AUC and Average Precision"]
+        Z["Brier Score and Calibration"]
+        AA["Confusion Matrix"]
+    end
+
+    subgraph EXPLAINABILITY["07 - EXPLAINABLE PREDICTIVE INTELLIGENCE"]
+        AB["Permutation Feature Importance"]
+        AC["Disruption Probability"]
+        AD["Predicted Risk Classification"]
+        AE["Review Capacity Analysis"]
+        AF["Shipment Prioritization"]
+
+        AC --> AD
+        AC --> AE --> AF
+    end
+
+    subgraph OUTPUT["08 - MODEL OUTPUT AND DECISION SUPPORT"]
+        AG["Serialized Champion Model"]
+        AH["Model Performance Reports"]
+        AI["Shipment Prediction Register"]
+        AJ["Predictive Intelligence Dashboard"]
+        AK["Recommended Review Actions"]
+
+        AG & AH & AI --> AJ
+        AJ --> AK
+    end
+
+    C & D --> E
+
+    F --> J & L
+    N --> O & P
+
+    G --> Q
+    Q --> R & S & T
+
+    H & V --> W & X & Y & Z & AA
+
+    H & V --> AB & AC
+
+    V --> AG
+    W & X & Y & Z & AA & AB --> AH
+    AC & AD & AF --> AI
+
+    classDef source fill:#E0F2FE,stroke:#0369A1,color:#102B40
+    classDef partition fill:#DBEAFE,stroke:#2563EB,color:#102B40
+    classDef process fill:#CCFBF1,stroke:#168B91,color:#102B40
+    classDef model fill:#F1F5F9,stroke:#64748B,color:#102B40
+    classDef evaluation fill:#FEF3C7,stroke:#D4A017,color:#102B40
+    classDef champion fill:#102B40,stroke:#168B91,color:#FFFFFF
+    classDef excluded fill:#FEE2E2,stroke:#DC2626,color:#991B1B
+
+    class A,B,C,D source
+    class E,F,G,H partition
+    class I excluded
+    class J,K,L,M,N process
+    class O,P,Q model
+    class R,S,T,W,X,Y,Z,AA evaluation
+    class U,V champion
+    class AB,AC,AD,AE,AF process
+    class AG,AH,AI model
+    class AJ,AK champion

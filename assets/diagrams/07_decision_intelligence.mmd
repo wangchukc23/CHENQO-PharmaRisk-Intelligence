@@ -1,0 +1,94 @@
+﻿flowchart TD
+
+    subgraph INPUT["01 - ANALYTICAL INPUTS"]
+        A["Supplier and Product Risk Assessment"]
+        B["Disruption Simulation Results"]
+        C["Financial Exposure Analysis"]
+        D["Management Continuity Preference"]
+    end
+
+    subgraph STRATEGIES["02 - RESPONSE STRATEGIES"]
+        E["No Mitigation"]
+        F["Alternative Sourcing"]
+        G["Emergency Procurement"]
+        H["Combined Response"]
+    end
+
+    subgraph CRITERIA["03 - DECISION CRITERIA"]
+        I["Total Economic Impact"]
+        J["Final Shortage Units"]
+        K["Critical Products with Shortages"]
+    end
+
+    subgraph NORMALIZATION["04 - SCORE NORMALIZATION"]
+        L["Min-Max Normalization"]
+        M["Lower Values Represent Better Outcomes"]
+        N["Convert Criteria to 0-100 Scores"]
+
+        L --> M --> N
+    end
+
+    subgraph SCORING["05 - MULTI-CRITERIA SCORING"]
+        O["Economic Performance Score"]
+        P["Shortage Reduction Score"]
+        Q["Critical Product Continuity Score"]
+        R["Combined Continuity Score"]
+
+        P & Q --> R
+    end
+
+    subgraph WEIGHTING["06 - MANAGEMENT PREFERENCE"]
+        S["Economic Priority Weight"]
+        T["Continuity Priority Weight"]
+        U["Weighted Decision Score"]
+
+        S & T --> U
+    end
+
+    subgraph RANKING["07 - STRATEGY RANKING"]
+        V["Rank Strategies by Decision Score"]
+        W["Apply Deterministic Tie-Breaking"]
+        X["Highest-Ranked Response Strategy"]
+
+        V --> W --> X
+    end
+
+    subgraph OUTPUT["08 - EXECUTIVE DECISION SUPPORT"]
+        Y["Financial Intelligence Dashboard"]
+        Z["Interactive Decision Strategy Matrix"]
+        AA["Economic and Continuity Trade-Offs"]
+        AB["Management Review and Final Decision"]
+
+        Y & Z --> AA --> AB
+    end
+
+    B --> E & F & G & H
+    E & F & G & H --> I & J & K
+
+    I & J & K --> L
+    N --> O & P & Q
+
+    D --> S & T
+    O & R --> U
+
+    U --> V
+    X --> Z
+    C --> Y
+    A --> AA
+    I & J & K --> Y
+
+    classDef input fill:#E0F2FE,stroke:#0369A1,color:#102B40
+    classDef strategy fill:#DBEAFE,stroke:#2563EB,color:#102B40
+    classDef criteria fill:#FEF3C7,stroke:#D4A017,color:#102B40
+    classDef process fill:#CCFBF1,stroke:#168B91,color:#102B40
+    classDef score fill:#F1F5F9,stroke:#64748B,color:#102B40
+    classDef decision fill:#102B40,stroke:#168B91,color:#FFFFFF
+
+    class A,B,C,D input
+    class E,F,G,H strategy
+    class I,J,K criteria
+    class L,M,N process
+    class O,P,Q,R,S,T score
+    class U,V,W,X decision
+    class Y,Z,AA process
+    class AB decision

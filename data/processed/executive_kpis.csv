@@ -1,0 +1,2 @@
+total_suppliers,total_products,supplier_countries,total_shipments,disrupted_shipments,disruption_rate_pct,on_time_delivery_pct,average_delay_days,total_shipment_value_usd,total_freight_cost_usd,total_ordered_units,total_received_units,shipment_fill_rate_pct,total_shortage_units
+120,60,12,15000,2706.0,18.04,48.93,3.49,2935661008.77,52199663.8,38900352.0,38047599.0,97.81,291404.0

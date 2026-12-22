@@ -1,0 +1,40 @@
+{
+    "project": "CHENQO PharmaRisk Intelligence",
+    "data_classification": "Synthetic",
+    "random_seed": 42,
+    "dataset_count": 6,
+    "total_records": 16092,
+    "total_columns": 67,
+    "validation_controls": 30,
+    "validation_passed": 30,
+    "disrupted_shipments": 2706,
+    "disruption_rate_pct": 18.04,
+    "total_shipment_value_usd": 2935661008.77,
+    "total_shortage_units": 291404,
+    "datasets": {
+        "countries": {
+            "records": 12,
+            "columns": 7
+        },
+        "suppliers": {
+            "records": 120,
+            "columns": 12
+        },
+        "products": {
+            "records": 60,
+            "columns": 10
+        },
+        "supply_contracts": {
+            "records": 180,
+            "columns": 8
+        },
+        "shipments": {
+            "records": 15000,
+            "columns": 19
+        },
+        "inventory": {
+            "records": 720,
+            "columns": 11
+        }
+    }
+}

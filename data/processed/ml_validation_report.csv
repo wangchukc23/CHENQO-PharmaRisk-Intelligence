@@ -1,0 +1,34 @@
+control,status
+Source record count,PASS
+Source shipment uniqueness,PASS
+Target classes,PASS
+Predictor completeness,PASS
+Training partition nonempty,PASS
+Validation partition nonempty,PASS
+Testing partition nonempty,PASS
+Chronological training separation,PASS
+Chronological testing separation,PASS
+Training outcomes available before validation,PASS
+Validation outcomes available before testing,PASS
+Training and validation ID separation,PASS
+Training and testing ID separation,PASS
+Validation and testing ID separation,PASS
+Training: both target classes,PASS
+Validation: both target classes,PASS
+Testing: both target classes,PASS
+No post-shipment outcome predictors,PASS
+Logistic Regression: probability bounds,PASS
+Logistic Regression: confusion reconciliation,PASS
+Random Forest: probability bounds,PASS
+Random Forest: confusion reconciliation,PASS
+Model comparison coverage,PASS
+Champion model selected,PASS
+Champion threshold bounds,PASS
+Prediction record reconciliation,PASS
+Prediction shipment uniqueness,PASS
+Feature importance coverage,PASS
+Risk distribution reconciliation,PASS
+Review capacity coverage,PASS
+Review capture monotonicity,PASS
+Review capture bounds,PASS
+Saved model prediction reproducibility,PASS

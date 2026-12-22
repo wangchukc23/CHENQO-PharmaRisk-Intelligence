@@ -1,0 +1,16 @@
+{
+    "project": "CHENQO PharmaRisk Intelligence",
+    "model": "Deterministic Disruption Simulator",
+    "data_classification": "Synthetic",
+    "scenarios_evaluated": 6,
+    "strategies_evaluated": 4,
+    "scenario_strategy_combinations": 24,
+    "product_level_simulations": 1440,
+    "highest_impact_scenario": "Severe Global Disruption",
+    "highest_unmitigated_economic_impact_usd": 127845007.1,
+    "highest_impact_scenario_shortage_units": 1895990,
+    "validation_controls": 208,
+    "validation_passed": 208,
+    "database_access": "READ ONLY",
+    "final_status": "PASS"
+}

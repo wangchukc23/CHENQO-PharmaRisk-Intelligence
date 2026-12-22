@@ -1,0 +1,93 @@
+﻿flowchart TD
+
+    subgraph INPUT["01 - SCENARIO CONFIGURATION"]
+        A["Affected Country or Global Network"]
+        B["Disruption Severity"]
+        C["Disruption Duration"]
+        D["Demand Surge"]
+    end
+
+    subgraph DATA["02 - BASELINE DATA"]
+        E["Product Demand and Criticality"]
+        F["Supplier Contract Allocations"]
+        G["Available Inventory"]
+        H["Product Costs and Selling Prices"]
+    end
+
+    subgraph SIMULATION["03 - DISRUPTION SIMULATION"]
+        I["Calculate Scenario Demand"]
+        J["Calculate Affected Supply Share"]
+        K["Estimate Supply Loss"]
+        L["Calculate Remaining Supply"]
+        M["Calculate Pre-Mitigation Shortage"]
+
+        J --> K --> L --> M
+        I --> M
+    end
+
+    subgraph MITIGATION["04 - MITIGATION STRATEGIES"]
+        N["No Mitigation"]
+        O["Alternative Sourcing"]
+        P["Emergency Procurement"]
+        Q["Combined Response"]
+    end
+
+    subgraph OPERATIONAL["05 - OPERATIONAL IMPACT"]
+        R["Recovered Supply Units"]
+        S["Final Shortage Units"]
+        T["Demand Fulfilment Rate"]
+        U["Critical Products with Shortages"]
+
+        R --> S
+        S --> T & U
+    end
+
+    subgraph FINANCIAL["06 - FINANCIAL IMPACT"]
+        V["Revenue Exposure"]
+        W["Lost Contribution Margin"]
+        X["Mitigation Premium Costs"]
+        Y["Total Economic Impact"]
+        Z["Net Mitigation Benefit"]
+
+        W & X --> Y
+        Y --> Z
+    end
+
+    subgraph DECISION["07 - STRATEGIC DECISION SUPPORT"]
+        AA["Compare Four Response Strategies"]
+        AB["Lowest Economic Impact Strategy"]
+        AC["Continuity Priority Strategy"]
+        AD["Management Recommendations"]
+
+        AA --> AB & AC
+        AB & AC --> AD
+    end
+
+    A & F --> J
+    B & C --> K
+    C & D & E --> I
+    G --> M
+
+    M --> N & O & P & Q
+    N & O & P & Q --> R
+    M --> S
+
+    S & H --> V & W
+    R & H --> X
+    M --> Z
+
+    T & U & Y & Z --> AA
+
+    classDef input fill:#E0F2FE,stroke:#0369A1,color:#102B40
+    classDef data fill:#DBEAFE,stroke:#2563EB,color:#102B40
+    classDef process fill:#CCFBF1,stroke:#168B91,color:#102B40
+    classDef strategy fill:#F1F5F9,stroke:#64748B,color:#102B40
+    classDef impact fill:#FEF3C7,stroke:#D4A017,color:#102B40
+    classDef decision fill:#102B40,stroke:#168B91,color:#FFFFFF
+
+    class A,B,C,D input
+    class E,F,G,H data
+    class I,J,K,L,M process
+    class N,O,P,Q strategy
+    class R,S,T,U,V,W,X,Y,Z impact
+    class AA,AB,AC,AD decision

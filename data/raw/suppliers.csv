@@ -1,0 +1,121 @@
+supplier_id,supplier_name,country_code,supplier_type,years_in_operation,annual_capacity_units,on_time_delivery_rate,quality_acceptance_rate,financial_stability_score,compliance_score,average_lead_time_days,cold_chain_capable
+SUP-0001,Pharma Supplier 001,CHE,Contract Manufacturer,19,2221774,0.9118,0.9093,98.54,89.25,53,0
+SUP-0002,Pharma Supplier 002,USA,Specialty Pharmaceutical Supplier,20,2551724,0.9749,0.9637,89.37,74.95,27,1
+SUP-0003,Pharma Supplier 003,CHN,Specialty Pharmaceutical Supplier,5,4305627,0.8937,0.9751,61.27,98.68,51,0
+SUP-0004,Pharma Supplier 004,CHE,Specialty Pharmaceutical Supplier,10,1883139,0.732,0.9153,80.98,88.51,32,0
+SUP-0005,Pharma Supplier 005,IND,Specialty Pharmaceutical Supplier,17,474081,0.7721,0.9129,68.54,65.21,32,0
+SUP-0006,Pharma Supplier 006,IND,API Manufacturer,34,3185845,0.8059,0.9824,88.29,72.44,44,1
+SUP-0007,Pharma Supplier 007,DEU,Contract Manufacturer,8,4180410,0.722,0.9779,79.89,86.73,17,0
+SUP-0008,Pharma Supplier 008,IND,Contract Manufacturer,24,282585,0.7515,0.9662,68.27,80.44,14,0
+SUP-0009,Pharma Supplier 009,CHN,Contract Manufacturer,24,543775,0.8036,0.9031,66.2,64.66,37,1
+SUP-0010,Pharma Supplier 010,JPN,API Manufacturer,11,4126204,0.7974,0.9291,79.71,80.07,10,0
+SUP-0011,Pharma Supplier 011,DEU,Finished Drug Manufacturer,18,2147997,0.7659,0.9022,45.4,87.51,50,1
+SUP-0012,Pharma Supplier 012,CAN,Specialty Pharmaceutical Supplier,22,4696451,0.9115,0.9442,62.86,68.57,15,1
+SUP-0013,Pharma Supplier 013,IND,Specialty Pharmaceutical Supplier,6,1778694,0.9845,0.9899,81.98,66.96,13,0
+SUP-0014,Pharma Supplier 014,CHE,Finished Drug Manufacturer,30,3966132,0.7949,0.9095,94.16,75.51,31,1
+SUP-0015,Pharma Supplier 015,IND,Specialty Pharmaceutical Supplier,25,2779845,0.9556,0.9751,83.17,74.44,16,1
+SUP-0016,Pharma Supplier 016,CHN,API Manufacturer,27,3180851,0.8343,0.9041,69.64,69.84,11,1
+SUP-0017,Pharma Supplier 017,USA,API Manufacturer,25,3988067,0.9744,0.9575,60.81,81.59,16,1
+SUP-0018,Pharma Supplier 018,KOR,Finished Drug Manufacturer,21,2388827,0.7428,0.9482,69.44,97.2,49,1
+SUP-0019,Pharma Supplier 019,CHN,Specialty Pharmaceutical Supplier,13,4773487,0.8632,0.9435,41.3,92.18,24,0
+SUP-0020,Pharma Supplier 020,USA,Finished Drug Manufacturer,24,1646891,0.9049,0.9278,79.57,87.71,12,0
+SUP-0021,Pharma Supplier 021,USA,Contract Manufacturer,37,4878261,0.7303,0.9549,62.26,92.34,19,0
+SUP-0022,Pharma Supplier 022,IND,API Manufacturer,39,3210672,0.8616,0.9253,96.16,62.41,22,1
+SUP-0023,Pharma Supplier 023,IND,Specialty Pharmaceutical Supplier,40,842545,0.9259,0.9882,93.61,78.35,55,1
+SUP-0024,Pharma Supplier 024,CHE,Finished Drug Manufacturer,28,2110077,0.746,0.9739,55.75,97.16,27,1
+SUP-0025,Pharma Supplier 025,USA,API Manufacturer,34,4470366,0.7693,0.9593,92.47,63.84,15,1
+SUP-0026,Pharma Supplier 026,CHE,Finished Drug Manufacturer,39,2546604,0.7596,0.9014,53.78,60.93,34,0
+SUP-0027,Pharma Supplier 027,USA,Finished Drug Manufacturer,22,4644761,0.8798,0.9198,88.25,87.19,44,0
+SUP-0028,Pharma Supplier 028,USA,Finished Drug Manufacturer,7,2879682,0.8293,0.9298,69.32,84.83,57,0
+SUP-0029,Pharma Supplier 029,IND,Specialty Pharmaceutical Supplier,38,2545907,0.8727,0.9628,46.35,61.32,8,1
+SUP-0030,Pharma Supplier 030,BRA,API Manufacturer,25,989194,0.9412,0.9463,87.09,55.8,57,1
+SUP-0031,Pharma Supplier 031,IRL,Finished Drug Manufacturer,33,2368738,0.866,0.96,92.06,82.14,19,1
+SUP-0032,Pharma Supplier 032,IND,Specialty Pharmaceutical Supplier,19,657271,0.9586,0.9449,54.87,65.65,42,0
+SUP-0033,Pharma Supplier 033,IRL,Specialty Pharmaceutical Supplier,7,4419998,0.8835,0.9145,89.48,68.97,10,1
+SUP-0034,Pharma Supplier 034,KOR,Contract Manufacturer,9,863718,0.7622,0.9114,41.27,57.49,22,1
+SUP-0035,Pharma Supplier 035,USA,Finished Drug Manufacturer,25,2628378,0.8282,0.9315,70.27,94.38,43,0
+SUP-0036,Pharma Supplier 036,USA,Finished Drug Manufacturer,9,4456671,0.7886,0.9566,64.98,57.22,19,1
+SUP-0037,Pharma Supplier 037,CHN,Specialty Pharmaceutical Supplier,6,557272,0.7343,0.9916,45.95,92.96,52,0
+SUP-0038,Pharma Supplier 038,BRA,Finished Drug Manufacturer,33,2938886,0.8967,0.9771,48.07,79.12,49,1
+SUP-0039,Pharma Supplier 039,JPN,Specialty Pharmaceutical Supplier,20,3942275,0.8959,0.9264,48.39,76.5,27,1
+SUP-0040,Pharma Supplier 040,IND,Finished Drug Manufacturer,16,2574764,0.8101,0.9376,81.14,68.36,26,0
+SUP-0041,Pharma Supplier 041,KOR,Specialty Pharmaceutical Supplier,21,3874421,0.8672,0.984,79.16,91.2,24,1
+SUP-0042,Pharma Supplier 042,CHN,API Manufacturer,13,965922,0.7757,0.9688,91.64,60.94,46,1
+SUP-0043,Pharma Supplier 043,USA,Contract Manufacturer,30,2945876,0.9774,0.9136,97.53,91.04,11,1
+SUP-0044,Pharma Supplier 044,IRL,Specialty Pharmaceutical Supplier,33,4663720,0.7897,0.9584,45.7,82.73,58,1
+SUP-0045,Pharma Supplier 045,CHN,API Manufacturer,24,2432050,0.8637,0.9756,87.95,77.15,32,1
+SUP-0046,Pharma Supplier 046,KOR,Specialty Pharmaceutical Supplier,7,3951183,0.7441,0.9651,65.12,89.84,13,0
+SUP-0047,Pharma Supplier 047,IND,Contract Manufacturer,37,4103859,0.7944,0.9361,58.87,62.09,48,1
+SUP-0048,Pharma Supplier 048,KOR,Contract Manufacturer,19,3713707,0.9207,0.9547,96.17,90.11,27,1
+SUP-0049,Pharma Supplier 049,IND,Contract Manufacturer,40,123963,0.9816,0.9117,91.03,83.67,45,1
+SUP-0050,Pharma Supplier 050,CHN,API Manufacturer,29,2768099,0.8449,0.9817,57.72,75.63,7,1
+SUP-0051,Pharma Supplier 051,IND,Contract Manufacturer,37,3717307,0.7504,0.9987,92.75,67.78,49,0
+SUP-0052,Pharma Supplier 052,USA,Contract Manufacturer,40,217436,0.8988,0.909,93.82,56.3,42,1
+SUP-0053,Pharma Supplier 053,USA,Specialty Pharmaceutical Supplier,32,4060913,0.9704,0.965,42.17,55.24,17,1
+SUP-0054,Pharma Supplier 054,CHN,Specialty Pharmaceutical Supplier,33,4819620,0.9536,0.9057,88.06,96.75,19,0
+SUP-0055,Pharma Supplier 055,DEU,Specialty Pharmaceutical Supplier,34,2288095,0.7755,0.9124,70.27,88.53,9,1
+SUP-0056,Pharma Supplier 056,JPN,Finished Drug Manufacturer,8,4085309,0.7731,0.9268,82.59,99.11,46,1
+SUP-0057,Pharma Supplier 057,USA,API Manufacturer,26,121457,0.9631,0.9702,50.39,59.13,9,1
+SUP-0058,Pharma Supplier 058,BRA,Contract Manufacturer,20,2760762,0.895,0.9567,48.71,97.57,49,1
+SUP-0059,Pharma Supplier 059,CHN,Contract Manufacturer,29,1361713,0.9787,0.9147,70.5,73.18,42,1
+SUP-0060,Pharma Supplier 060,USA,Specialty Pharmaceutical Supplier,8,4744470,0.8038,0.9424,76.66,83.56,22,1
+SUP-0061,Pharma Supplier 061,IND,Specialty Pharmaceutical Supplier,11,4750799,0.8072,0.9036,65.1,76.34,38,1
+SUP-0062,Pharma Supplier 062,CHN,Finished Drug Manufacturer,24,2989600,0.8982,0.9646,58.97,90.43,44,1
+SUP-0063,Pharma Supplier 063,IND,Contract Manufacturer,26,2679245,0.861,0.9729,93.18,96.45,26,1
+SUP-0064,Pharma Supplier 064,CHN,Finished Drug Manufacturer,33,1305017,0.9503,0.9489,46.95,58.24,23,0
+SUP-0065,Pharma Supplier 065,USA,API Manufacturer,13,2869946,0.7676,0.9311,84.56,55.66,25,0
+SUP-0066,Pharma Supplier 066,JPN,Finished Drug Manufacturer,17,3574962,0.8852,0.9118,61.9,98.13,15,0
+SUP-0067,Pharma Supplier 067,CHE,Finished Drug Manufacturer,14,3875938,0.914,0.9384,78.45,55.48,44,1
+SUP-0068,Pharma Supplier 068,CHN,Finished Drug Manufacturer,9,3586375,0.95,0.9979,73.36,92.76,15,0
+SUP-0069,Pharma Supplier 069,USA,Contract Manufacturer,20,4230441,0.742,0.9748,66.03,76.12,28,1
+SUP-0070,Pharma Supplier 070,CAN,API Manufacturer,37,4709538,0.784,0.9289,69.41,81.39,9,1
+SUP-0071,Pharma Supplier 071,USA,Finished Drug Manufacturer,12,4218839,0.8953,0.9643,80.21,89.33,52,1
+SUP-0072,Pharma Supplier 072,IND,Contract Manufacturer,23,4417810,0.9522,0.9478,86.12,93.34,25,1
+SUP-0073,Pharma Supplier 073,SGP,Finished Drug Manufacturer,25,688814,0.8137,0.9494,71.88,59.72,52,1
+SUP-0074,Pharma Supplier 074,KOR,Contract Manufacturer,26,2018367,0.8132,0.919,41.49,96.74,16,1
+SUP-0075,Pharma Supplier 075,IND,API Manufacturer,25,2875967,0.7965,0.9696,78.03,99.18,7,1
+SUP-0076,Pharma Supplier 076,CHN,Specialty Pharmaceutical Supplier,31,3289328,0.9182,0.9954,86.92,94.01,55,1
+SUP-0077,Pharma Supplier 077,CHE,Specialty Pharmaceutical Supplier,19,3283398,0.8999,0.996,99.07,67.97,36,0
+SUP-0078,Pharma Supplier 078,CHE,Contract Manufacturer,16,123091,0.7313,0.977,69.38,99.35,13,1
+SUP-0079,Pharma Supplier 079,BRA,API Manufacturer,18,462749,0.7433,0.955,88.12,96.61,49,0
+SUP-0080,Pharma Supplier 080,USA,API Manufacturer,17,4770449,0.7501,0.9669,82.8,89.82,9,0
+SUP-0081,Pharma Supplier 081,CHE,Finished Drug Manufacturer,33,1970909,0.7845,0.9616,91.49,55.2,9,1
+SUP-0082,Pharma Supplier 082,DEU,Contract Manufacturer,4,3822272,0.9663,0.9665,54.26,93.38,28,1
+SUP-0083,Pharma Supplier 083,JPN,Specialty Pharmaceutical Supplier,14,3577237,0.8292,0.9272,93.19,63.44,38,1
+SUP-0084,Pharma Supplier 084,IND,Finished Drug Manufacturer,30,2181953,0.9947,0.9293,64.48,61.16,50,1
+SUP-0085,Pharma Supplier 085,BRA,Specialty Pharmaceutical Supplier,29,3700026,0.8279,0.9906,69.81,61.05,39,1
+SUP-0086,Pharma Supplier 086,USA,Finished Drug Manufacturer,10,2818566,0.8447,0.9628,60.6,73.92,7,0
+SUP-0087,Pharma Supplier 087,CHE,Contract Manufacturer,23,4904499,0.9667,0.9233,59.52,95.91,22,1
+SUP-0088,Pharma Supplier 088,CHE,API Manufacturer,25,3137463,0.8023,0.9239,59.35,61.99,42,0
+SUP-0089,Pharma Supplier 089,IND,API Manufacturer,24,1327948,0.9356,0.9434,68.58,99.76,49,0
+SUP-0090,Pharma Supplier 090,IRL,Contract Manufacturer,37,1408340,0.7709,0.9557,46.11,84.38,49,0
+SUP-0091,Pharma Supplier 091,CHN,Specialty Pharmaceutical Supplier,19,784375,0.9839,0.9102,42.46,66.07,8,1
+SUP-0092,Pharma Supplier 092,IND,Finished Drug Manufacturer,22,3971761,0.734,0.911,63.07,57.72,23,0
+SUP-0093,Pharma Supplier 093,MEX,Specialty Pharmaceutical Supplier,14,2503509,0.8346,0.9002,46.72,93.82,28,1
+SUP-0094,Pharma Supplier 094,CHN,Finished Drug Manufacturer,21,243314,0.8386,0.9773,90.47,66.72,24,1
+SUP-0095,Pharma Supplier 095,IND,Specialty Pharmaceutical Supplier,21,4330036,0.7828,0.9327,95.82,57.19,43,1
+SUP-0096,Pharma Supplier 096,DEU,API Manufacturer,8,3057613,0.758,0.991,40.56,63.47,9,1
+SUP-0097,Pharma Supplier 097,USA,Contract Manufacturer,26,2429959,0.8765,0.9584,90.97,55.21,20,0
+SUP-0098,Pharma Supplier 098,CHN,Finished Drug Manufacturer,9,4493848,0.9553,0.9252,95.13,75.45,48,1
+SUP-0099,Pharma Supplier 099,BRA,API Manufacturer,16,3697282,0.8076,0.9791,76.04,64.74,50,1
+SUP-0100,Pharma Supplier 100,IND,Specialty Pharmaceutical Supplier,5,4323208,0.8153,0.9019,49.93,87.63,8,0
+SUP-0101,Pharma Supplier 101,CHE,Specialty Pharmaceutical Supplier,15,708466,0.8833,0.9125,48.62,86.19,55,1
+SUP-0102,Pharma Supplier 102,CHN,API Manufacturer,40,1398441,0.7246,0.9983,75.08,60.71,7,0
+SUP-0103,Pharma Supplier 103,SGP,Finished Drug Manufacturer,23,910483,0.7951,0.905,75.67,68.26,40,0
+SUP-0104,Pharma Supplier 104,JPN,API Manufacturer,3,354369,0.7836,0.9865,55.22,82.48,39,1
+SUP-0105,Pharma Supplier 105,IND,Specialty Pharmaceutical Supplier,28,2710008,0.8759,0.9751,99.01,73.87,46,1
+SUP-0106,Pharma Supplier 106,USA,API Manufacturer,33,1856312,0.8322,0.9093,93.38,72.78,35,0
+SUP-0107,Pharma Supplier 107,USA,Finished Drug Manufacturer,39,1400389,0.7749,0.985,94.75,64.55,16,1
+SUP-0108,Pharma Supplier 108,CHE,Contract Manufacturer,36,3264848,0.8622,0.9734,83.87,90.23,27,1
+SUP-0109,Pharma Supplier 109,USA,Specialty Pharmaceutical Supplier,37,3527501,0.9395,0.9099,52.26,88.46,53,1
+SUP-0110,Pharma Supplier 110,BRA,Specialty Pharmaceutical Supplier,17,4044429,0.9641,0.9391,59.15,82.39,45,1
+SUP-0111,Pharma Supplier 111,IND,API Manufacturer,25,2921347,0.8486,0.9195,62.63,72.73,57,1
+SUP-0112,Pharma Supplier 112,CAN,Finished Drug Manufacturer,29,329142,0.9826,0.9241,45.94,88.91,25,0
+SUP-0113,Pharma Supplier 113,IND,Finished Drug Manufacturer,10,4880659,0.8636,0.9464,55.57,57.03,17,1
+SUP-0114,Pharma Supplier 114,KOR,API Manufacturer,27,3400092,0.7504,0.925,57.69,89.42,33,0
+SUP-0115,Pharma Supplier 115,SGP,API Manufacturer,40,3108417,0.9821,0.9071,48.27,68.7,60,1
+SUP-0116,Pharma Supplier 116,USA,Specialty Pharmaceutical Supplier,35,3740514,0.8692,0.9164,55.2,62.21,40,0
+SUP-0117,Pharma Supplier 117,CHN,Contract Manufacturer,30,3725079,0.8221,0.9401,85.6,89.76,22,1
+SUP-0118,Pharma Supplier 118,KOR,Finished Drug Manufacturer,7,1241254,0.7476,0.9262,90.79,63.08,55,1
+SUP-0119,Pharma Supplier 119,IND,API Manufacturer,12,4407089,0.9541,0.9866,60.36,78.89,45,1
+SUP-0120,Pharma Supplier 120,IND,Finished Drug Manufacturer,9,279077,0.9642,0.977,71.06,77.08,57,1

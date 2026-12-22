@@ -1,0 +1,138 @@
+
+flowchart TD
+    subgraph L1["01 — DATA SOURCE LAYER"]
+        A["Synthetic Data Generator"]
+        B["Six Relational CSV Datasets"]
+        A --> B
+    end
+
+    subgraph L2["02 — DATA ENGINEERING LAYER"]
+        C["Data Quality Validation"]
+        D[("DuckDB Database")]
+        E["10 Analytical SQL Views"]
+        C --> D --> E
+    end
+
+    subgraph L3["03 — ANALYTICAL INTELLIGENCE LAYER"]
+        F["Descriptive Analytics"]
+        G["Mathematical Risk Engine"]
+        H["Disruption Simulation"]
+        I["Predictive Machine Learning"]
+        J["Financial Analytics"]
+    end
+
+    subgraph L4["04 — BUSINESS INTELLIGENCE LAYER"]
+        K["Executive Command Center"]
+        L["Global Risk Intelligence"]
+        M["Supplier and Product Intelligence"]
+        N["Scenario Laboratory"]
+        O["Predictive Intelligence"]
+        P["Financial and Decision Intelligence"]
+    end
+
+    subgraph L5["05 — DECISION SUPPORT LAYER"]
+        Q["Risk Prioritization"]
+        R["Mitigation Evaluation"]
+        S["Management Recommendations"]
+    end
+
+    B --> C
+    E --> F & G & H & I & J
+
+    F --> K
+    G --> K & L & M
+    H --> N & P
+    I --> O
+    J --> P
+
+    K & L & M & O --> Q
+    N & P --> R
+    Q & R --> S
+
+    T["Automated Testing and Validation"]
+    T -.-> L2
+    T -.-> L3
+    T -.-> L4
+
+    classDef source fill:#E0F2FE,stroke:#0369A1,color:#102B40
+    classDef engineering fill:#DBEAFE,stroke:#2563EB,color:#102B40
+    classDef analytics fill:#CCFBF1,stroke:#168B91,color:#102B40
+    classDef dashboard fill:#F1F5F9,stroke:#64748B,color:#102B40
+    classDef decision fill:#102B40,stroke:#168B91,color:#FFFFFF
+    classDef validation fill:#FEF3C7,stroke:#D4A017,color:#102B40
+
+    class A,B source
+    class C,D,E engineering
+    class F,G,H,I,J analytics
+    class K,L,M,N,O,P dashboard
+    class Q,R,S decision
+    class T validation
+
+flowchart TD
+    subgraph L1["01 — DATA SOURCE LAYER"]
+        A["Synthetic Data Generator"]
+        B["Six Relational CSV Datasets"]
+        A --> B
+    end
+
+    subgraph L2["02 — DATA ENGINEERING LAYER"]
+        C["Data Quality Validation"]
+        D[("DuckDB Database")]
+        E["10 Analytical SQL Views"]
+        C --> D --> E
+    end
+
+    subgraph L3["03 — ANALYTICAL INTELLIGENCE LAYER"]
+        F["Descriptive Analytics"]
+        G["Mathematical Risk Engine"]
+        H["Disruption Simulation"]
+        I["Predictive Machine Learning"]
+        J["Financial Analytics"]
+    end
+
+    subgraph L4["04 — BUSINESS INTELLIGENCE LAYER"]
+        K["Executive Command Center"]
+        L["Global Risk Intelligence"]
+        M["Supplier and Product Intelligence"]
+        N["Scenario Laboratory"]
+        O["Predictive Intelligence"]
+        P["Financial and Decision Intelligence"]
+    end
+
+    subgraph L5["05 — DECISION SUPPORT LAYER"]
+        Q["Risk Prioritization"]
+        R["Mitigation Evaluation"]
+        S["Management Recommendations"]
+    end
+
+    B --> C
+    E --> F & G & H & I & J
+
+    F --> K
+    G --> K & L & M
+    H --> N & P
+    I --> O
+    J --> P
+
+    K & L & M & O --> Q
+    N & P --> R
+    Q & R --> S
+
+    T["Automated Testing and Validation"]
+    T -.-> L2
+    T -.-> L3
+    T -.-> L4
+
+    classDef source fill:#E0F2FE,stroke:#0369A1,color:#102B40
+    classDef engineering fill:#DBEAFE,stroke:#2563EB,color:#102B40
+    classDef analytics fill:#CCFBF1,stroke:#168B91,color:#102B40
+    classDef dashboard fill:#F1F5F9,stroke:#64748B,color:#102B40
+    classDef decision fill:#102B40,stroke:#168B91,color:#FFFFFF
+    classDef validation fill:#FEF3C7,stroke:#D4A017,color:#102B40
+
+    class A,B source
+    class C,D,E engineering
+    class F,G,H,I,J analytics
+    class K,L,M,N,O,P dashboard
+    class Q,R,S decision
+    class T validation

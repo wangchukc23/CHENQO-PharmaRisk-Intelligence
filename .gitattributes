@@ -1,0 +1,25 @@
+# Normalize text files
+* text=auto
+
+# Source code and documentation
+*.py text eol=lf
+*.md text eol=lf
+*.mmd text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.toml text eol=lf
+*.sql text eol=lf
+*.css text eol=lf
+
+# Binary file protection
+*.pdf binary
+*.xlsx binary
+*.xls binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.ico binary
+*.zip binary
+*.duckdb binary
+*.joblib binary
+*.pkl binary

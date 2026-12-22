@@ -1,0 +1,5 @@
+threshold,accuracy,balanced_accuracy,precision,recall,f1_score,roc_auc,pr_auc,brier_score,true_negatives,false_positives,false_negatives,true_positives,model,partition
+0.166076,0.541693,0.583902,0.199253,0.645161,0.304472,0.599786,0.209257,0.129716,704,643,88,160,Logistic Regression,validation
+0.148542,0.42884,0.55821,0.17909,0.745968,0.288837,0.559438,0.177388,0.132289,499,848,63,185,Random Forest,validation
+0.166076,0.556029,0.570296,0.215756,0.592138,0.316273,0.589133,0.232525,0.1412,1064,876,166,241,Logistic Regression,test
+0.148542,0.439284,0.532683,0.188485,0.675676,0.294748,0.557313,0.201486,0.143425,756,1184,132,275,Random Forest,test

@@ -1,0 +1,4 @@
+partition,record_count,start_date,end_date,disrupted_shipments,disruption_rate_pct
+Training,9618,2024-01-01,2025-05-17,1690,17.57
+Validation,1595,2025-05-26,2025-09-05,248,15.55
+Test,2347,2025-09-13,2025-12-31,407,17.34

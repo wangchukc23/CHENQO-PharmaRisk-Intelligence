@@ -1,0 +1,81 @@
+{
+    "enterprise": {
+        "total_suppliers": 120.0,
+        "total_products": 60.0,
+        "supplier_countries": 12.0,
+        "total_shipments": 15000.0,
+        "disrupted_shipments": 2706.0,
+        "disruption_rate_pct": 18.04,
+        "on_time_delivery_pct": 48.93,
+        "average_delay_days": 3.49,
+        "total_shipment_value_usd": 2935661008.77,
+        "total_freight_cost_usd": 52199663.8,
+        "total_ordered_units": 38900352.0,
+        "total_received_units": 38047599.0,
+        "shipment_fill_rate_pct": 97.81,
+        "total_shortage_units": 291404.0
+    },
+    "geographic": {
+        "countries_assessed": 12,
+        "largest_exposure_country": "India",
+        "largest_exposure_share_pct": 26.73,
+        "top_three_exposure_pct": 60.519999999999996,
+        "highest_average_risk_country": "Mexico"
+    },
+    "risk": {
+        "enterprise_risk_score": 43.76,
+        "average_supplier_risk": 36.99,
+        "average_product_risk": 45.01,
+        "high_or_critical_suppliers": 9,
+        "high_or_critical_products": 19,
+        "products_below_safety_stock": 50,
+        "products_stocked_out": 17,
+        "highest_risk_supplier": "SUP-0092",
+        "highest_supplier_risk_score": 56.09,
+        "highest_risk_product": "PRD-0045",
+        "highest_product_risk_score": 71.14
+    },
+    "simulation": {
+        "scenarios_assessed": 6,
+        "strategies_assessed": 4,
+        "scenario_strategy_evaluations": 24,
+        "product_level_evaluations": 1440,
+        "worst_baseline_scenario": "Severe Global Disruption",
+        "worst_baseline_impact_usd": 127845007.1,
+        "worst_baseline_shortage_units": 1895990,
+        "lowest_cost_strategy": "Emergency Procurement",
+        "mitigated_impact_usd": 90226978.99,
+        "economic_savings_usd": 37618028.11,
+        "economic_savings_pct": 29.424714318780776,
+        "mitigated_shortage_units": 758395,
+        "mitigated_fulfilment_pct": 74.29
+    },
+    "predictive": {
+        "champion_model": "Logistic Regression",
+        "test_records": 2347,
+        "classification_threshold": 0.166076,
+        "accuracy": 0.556029,
+        "precision": 0.215756,
+        "recall": 0.592138,
+        "f1_score": 0.316273,
+        "roc_auc": 0.589133,
+        "average_precision": 0.232525,
+        "baseline_average_precision": 0.1734128674904133,
+        "brier_score": 0.1412,
+        "top_features": [
+            "regulatory_risk",
+            "compliance_score",
+            "on_time_delivery_rate",
+            "cold_chain_required",
+            "transport_mode"
+        ],
+        "operational_readiness": "Research and demonstration only"
+    },
+    "financial": {
+        "total_procurement_value_usd": 2935661008.77,
+        "disrupted_shipment_value_usd": 523723811.65999997,
+        "unreceived_goods_value_usd": 64596649.63999999,
+        "total_freight_cost_usd": 52199663.8,
+        "interpretation": "Exposure values are not realized losses."
+    }
+}

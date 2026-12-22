@@ -1,0 +1,4 @@
+predicted_risk_level,shipment_count,actual_disruptions,average_probability,observed_disruption_rate_pct
+High,642,155,0.2377061388471818,24.14
+Low,86,6,0.0925329164995999,6.98
+Moderate,1619,246,0.1528087021957586,15.19

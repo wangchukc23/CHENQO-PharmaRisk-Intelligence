@@ -1,0 +1,17 @@
+feature,importance_mean,importance_std,rank,model
+regulatory_risk,0.0322470120596368,0.0074698614497438,1,Logistic Regression
+compliance_score,0.0216270974656493,0.0021177788207227,2,Logistic Regression
+on_time_delivery_rate,0.0196044986320346,0.0057117005133017,3,Logistic Regression
+cold_chain_required,0.0065027756511492,0.0056298337766162,4,Logistic Regression
+transport_mode,0.0038009131635597,0.0035448536519304,5,Logistic Regression
+years_in_operation,0.0036614604056654,0.0020077112599959,6,Logistic Regression
+planned_lead_time_days,0.0029091884770583,0.002407449760382,7,Logistic Regression
+criticality,0.002887679953779,0.0022536103002187,8,Logistic Regression
+geopolitical_risk,0.0022697840090738,0.0044388429511429,9,Logistic Regression
+quality_acceptance_rate,0.0020989206872461,0.0034643927901731,10,Logistic Regression
+logistics_risk,0.0017458643826913,0.0044380372121238,11,Logistic Regression
+annual_capacity_units,0.0012579390030784,0.0013735383981935,12,Logistic Regression
+ordered_units,0.000840369798455,0.0021085862121222,13,Logistic Regression
+country_risk_score,0.0006390502346779,0.0023573980984843,14,Logistic Regression
+financial_stability_score,5.822237414765396e-06,0.001102107555687,15,Logistic Regression
+therapeutic_category,-0.0026643403432001,0.0044198920850442,16,Logistic Regression

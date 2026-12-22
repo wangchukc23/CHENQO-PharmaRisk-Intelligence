@@ -1,0 +1,78 @@
+﻿flowchart TD
+
+    subgraph SOURCE["01 - DATA GENERATION"]
+        A["Synthetic Data Generation - Script 02"]
+        B["Six Raw CSV Datasets"]
+        C{"Data Quality Validation"}
+        A --> B --> C
+    end
+
+    subgraph DATABASE["02 - DATA ENGINEERING"]
+        D["DuckDB Construction - Script 03"]
+        E{"Database Validation"}
+        F["10 Analytical SQL Views"]
+        D --> E
+        E -->|Pass| F
+    end
+
+    subgraph ANALYTICS["03 - ANALYTICAL PROCESSING"]
+        G["Risk Assessment - Script 04"]
+        H["Disruption Simulation - Script 05"]
+        I["Predictive Modelling - Script 06"]
+    end
+
+    subgraph OUTPUT["04 - ANALYTICAL OUTPUTS"]
+        J["Supplier and Product Risk Registers"]
+        K["Scenario and Financial Results"]
+        L["Model Performance and Predictions"]
+        M["Processed CSV and JSON Outputs"]
+    end
+
+    subgraph APPLICATION["05 - APPLICATION LAYER"]
+        N["Streamlit Intelligence Platform"]
+        O["Six Interactive Dashboard Modules"]
+        N --> O
+    end
+
+    subgraph VALIDATION["06 - QUALITY ASSURANCE"]
+        P["Dashboard Integration Validation - Script 07"]
+        Q["Independent Pytest Suite"]
+        R["Validation Reports and Evidence"]
+        P & Q --> R
+    end
+
+    S["Investigate and Correct Failure"]
+
+    C -->|Pass| D
+    C -->|Fail| S
+    E -->|Fail| S
+
+    F --> G & H & I
+
+    G --> J
+    H --> K
+    I --> L
+
+    J & K & L --> M
+
+    F --> N
+    M --> N
+
+    O --> P
+    F & M --> Q
+
+    classDef source fill:#E0F2FE,stroke:#0369A1,color:#102B40
+    classDef engineering fill:#DBEAFE,stroke:#2563EB,color:#102B40
+    classDef analytics fill:#CCFBF1,stroke:#168B91,color:#102B40
+    classDef output fill:#F1F5F9,stroke:#64748B,color:#102B40
+    classDef application fill:#102B40,stroke:#168B91,color:#FFFFFF
+    classDef validation fill:#FEF3C7,stroke:#D4A017,color:#102B40
+    classDef failure fill:#FEE2E2,stroke:#DC2626,color:#991B1B
+
+    class A,B source
+    class D,F engineering
+    class G,H,I analytics
+    class J,K,L,M output
+    class N,O application
+    class C,E,P,Q,R validation
+    class S failure

@@ -1,0 +1,12 @@
+{
+    "stage": "09F.7",
+    "excel_published": true,
+    "controls_assessed": 117,
+    "controls_passed": 117,
+    "controls_failed": 0,
+    "technical_validation_passed": true,
+    "manual_visual_review_completed": false,
+    "formula_recalculation_verified": false,
+    "archive": "D:\\Academic\\Project\\CHENQO_PharmaRisk\\reports\\validation\\Stage09F7_20261222_165114_223655",
+    "sha256": "741f880c4f81fa76327f75e2822603b55faeea9d44d7fa27ed4ce0187fdb9eef"
+}

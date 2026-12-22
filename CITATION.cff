@@ -1,0 +1,35 @@
+
+cff-version: 1.2.0
+message: "If you reference this project in academic or professional work, please cite it using the following information."
+
+title: "CHENQO PharmaRisk Intelligence: Pharmaceutical Supply Chain Risk Intelligence and Decision Support Platform"
+
+authors:
+  - family-names: Wangchuk
+    given-names: Cheki
+
+version: 1.0.0
+
+type: software
+
+repository-code: "https://github.com/wangchukc23/CHENQO-PharmaRisk-Intelligence"
+
+abstract: >
+  An integrated analytical decision-support platform for
+  pharmaceutical supply chain vulnerability assessment,
+  geographic risk intelligence, disruption simulation,
+  predictive analytics, financial impact assessment,
+  and multi-criteria decision support using reproducible
+  synthetic data.
+
+keywords:
+  - Business Analytics
+  - Pharmaceutical Supply Chain
+  - Supply Chain Resilience
+  - Risk Intelligence
+  - Mathematical Modelling
+  - Machine Learning
+  - Decision Support Systems
+  - DuckDB
+  - Python
+  - Streamlit

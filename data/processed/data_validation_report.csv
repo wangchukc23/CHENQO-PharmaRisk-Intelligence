@@ -1,0 +1,31 @@
+control,status
+countries: record count,PASS
+countries: primary key uniqueness,PASS
+countries: no missing values,PASS
+suppliers: record count,PASS
+suppliers: primary key uniqueness,PASS
+suppliers: no missing values,PASS
+products: record count,PASS
+products: primary key uniqueness,PASS
+products: no missing values,PASS
+supply_contracts: record count,PASS
+supply_contracts: primary key uniqueness,PASS
+supply_contracts: no missing values,PASS
+shipments: record count,PASS
+shipments: primary key uniqueness,PASS
+shipments: no missing values,PASS
+inventory: record count,PASS
+inventory: primary key uniqueness,PASS
+inventory: no missing values,PASS
+Supplier country references,PASS
+Contract supplier references,PASS
+Contract product references,PASS
+Shipment contract references,PASS
+Inventory product references,PASS
+Contract allocation reconciliation,PASS
+Three suppliers per product,PASS
+Shipment quantity reconciliation,PASS
+Inventory balance reconciliation,PASS
+Inventory demand reconciliation,PASS
+Nonnegative inventory,PASS
+Valid shipment disruption labels,PASS

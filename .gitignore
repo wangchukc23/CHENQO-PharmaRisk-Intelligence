@@ -1,0 +1,39 @@
+﻿# Python environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Environment variables and secrets
+.env
+.env.*
+.streamlit/secrets.toml
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Generated databases and reports
+*.duckdb
+*.duckdb.wal
+*.log
+reports/generated/
+
+# Temporary files
+*.tmp
+*.bak
+models/trained/*.joblib
+models/trained/*.pkl
+reports/validation/*/
+reports/ci/
+*.pem
+*.key

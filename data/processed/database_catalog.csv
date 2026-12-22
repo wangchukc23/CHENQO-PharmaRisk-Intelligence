@@ -1,0 +1,17 @@
+object_name,object_type,record_count
+countries,TABLE,12
+suppliers,TABLE,120
+products,TABLE,60
+supply_contracts,TABLE,180
+shipments,TABLE,15000
+inventory,TABLE,720
+vw_executive_kpis,VIEW,1
+vw_monthly_shipments,VIEW,24
+vw_supplier_performance,VIEW,120
+vw_country_exposure,VIEW,12
+vw_product_concentration,VIEW,60
+vw_latest_inventory,VIEW,60
+vw_monthly_shortages,VIEW,12
+vw_disruption_reasons,VIEW,5
+vw_prediction_dataset,VIEW,15000
+vw_financial_exposure,VIEW,60

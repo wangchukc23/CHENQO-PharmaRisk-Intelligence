@@ -1,0 +1,12 @@
+model,risk_dimension,weight,average_raw_score,average_weighted_contribution
+Supplier Vulnerability,delivery_risk,0.25,49.55,12.3882
+Supplier Vulnerability,geographic_risk,0.2,29.03,5.8051
+Supplier Vulnerability,compliance_risk,0.2,22.55,4.5101
+Supplier Vulnerability,financial_risk,0.15,28.76,4.3146
+Supplier Vulnerability,quality_risk,0.1,53.76,5.3761
+Supplier Vulnerability,lead_time_risk,0.1,45.99,4.5991
+Product Vulnerability,supplier_risk,0.3,37.9,11.3685
+Product Vulnerability,concentration_risk,0.2,31.86,6.3727
+Product Vulnerability,inventory_risk,0.25,60.48,15.1208
+Product Vulnerability,criticality_risk,0.15,61.0,9.15
+Product Vulnerability,cold_chain_risk,0.1,30.0,3.0

@@ -1,0 +1,5 @@
+risk_level,supplier_count,product_count
+Low,13,2
+Moderate,98,39
+High,9,19
+Critical,0,0

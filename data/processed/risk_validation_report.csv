@@ -1,0 +1,21 @@
+control,status
+Supplier coverage,PASS
+Product coverage,PASS
+Supplier primary key uniqueness,PASS
+Product primary key uniqueness,PASS
+Supplier weight reconciliation,PASS
+Product weight reconciliation,PASS
+Supplier risk score bounds,PASS
+Product risk score bounds,PASS
+Enterprise risk score bounds,PASS
+Supplier risk score completeness,PASS
+Product risk score completeness,PASS
+Supplier classification reconciliation,PASS
+Product classification reconciliation,PASS
+Country supplier reconciliation,PASS
+Supplier procurement reconciliation,PASS
+Supplier allocation reconciliation,PASS
+Supplier contribution reconciliation,PASS
+Product contribution reconciliation,PASS
+Recommendation completeness,PASS
+Risk classification boundaries,PASS

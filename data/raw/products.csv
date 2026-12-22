@@ -1,0 +1,61 @@
+product_id,product_name,therapeutic_category,criticality,cold_chain_required,shelf_life_months,unit_cost_usd,unit_selling_price_usd,monthly_demand_units,safety_stock_days
+PRD-0001,Diabetes Product 001,Diabetes,Standard,0,31,21.5,52.47,3146,29
+PRD-0002,Emergency Medicine Product 002,Emergency Medicine,Standard,1,47,84.05,131.66,21984,15
+PRD-0003,Diabetes Product 003,Diabetes,Essential,0,16,49.59,90.81,24303,27
+PRD-0004,Neurology Product 004,Neurology,Critical,1,31,148.31,322.87,9901,29
+PRD-0005,Emergency Medicine Product 005,Emergency Medicine,Standard,0,17,52.53,88.15,2370,39
+PRD-0006,Vaccines Product 006,Vaccines,Critical,1,35,113.12,171.37,6055,43
+PRD-0007,Neurology Product 007,Neurology,Critical,0,28,2.34,3.75,22076,16
+PRD-0008,Diabetes Product 008,Diabetes,Essential,1,28,24.54,42.73,4676,43
+PRD-0009,Vaccines Product 009,Vaccines,Essential,1,23,109.47,227.14,16798,33
+PRD-0010,Antibiotics Product 010,Antibiotics,Standard,0,29,52.72,110.59,24669,41
+PRD-0011,Neurology Product 011,Neurology,Critical,0,13,134.09,333.85,11869,31
+PRD-0012,Anesthetics Product 012,Anesthetics,Essential,0,36,142.24,309.11,10461,27
+PRD-0013,Emergency Medicine Product 013,Emergency Medicine,Critical,0,32,77.32,137.18,5548,35
+PRD-0014,Respiratory Product 014,Respiratory,Standard,0,24,67.13,91.61,8797,35
+PRD-0015,Cardiovascular Product 015,Cardiovascular,Essential,0,36,4.93,7.38,4898,39
+PRD-0016,Immunology Product 016,Immunology,Standard,0,43,100.84,160.73,19382,19
+PRD-0017,Oncology Product 017,Oncology,Standard,0,22,136.73,263.56,14103,36
+PRD-0018,Anesthetics Product 018,Anesthetics,Essential,0,47,39.76,65.63,18232,45
+PRD-0019,Neurology Product 019,Neurology,Essential,0,26,5.44,12.75,24099,33
+PRD-0020,Diabetes Product 020,Diabetes,Essential,0,28,128.39,247.88,17912,30
+PRD-0021,Respiratory Product 021,Respiratory,Critical,0,35,38.14,91.72,8585,41
+PRD-0022,Immunology Product 022,Immunology,Critical,0,48,115.17,213.15,16030,29
+PRD-0023,Vaccines Product 023,Vaccines,Standard,1,20,97.43,153.19,12083,33
+PRD-0024,Diabetes Product 024,Diabetes,Critical,0,27,122.78,179.21,9784,15
+PRD-0025,Antibiotics Product 025,Antibiotics,Standard,0,24,126.2,279.9,15518,18
+PRD-0026,Cardiovascular Product 026,Cardiovascular,Standard,0,26,30.5,54.24,10626,34
+PRD-0027,Emergency Medicine Product 027,Emergency Medicine,Standard,0,46,12.31,27.55,6986,23
+PRD-0028,Respiratory Product 028,Respiratory,Critical,0,44,18.55,27.28,4737,28
+PRD-0029,Neurology Product 029,Neurology,Essential,0,32,103.55,257.84,1570,45
+PRD-0030,Antibiotics Product 030,Antibiotics,Critical,1,31,109.72,180.81,8127,29
+PRD-0031,Cardiovascular Product 031,Cardiovascular,Essential,1,27,101.5,226.78,17349,40
+PRD-0032,Immunology Product 032,Immunology,Critical,0,42,49.59,111.66,5017,30
+PRD-0033,Oncology Product 033,Oncology,Standard,1,45,132.1,190.48,8389,31
+PRD-0034,Oncology Product 034,Oncology,Essential,1,14,2.08,4.61,3372,16
+PRD-0035,Diabetes Product 035,Diabetes,Standard,0,36,26.86,62.48,7442,40
+PRD-0036,Neurology Product 036,Neurology,Essential,0,31,15.73,34.17,15101,22
+PRD-0037,Diabetes Product 037,Diabetes,Essential,0,39,113.04,193.28,10878,21
+PRD-0038,Vaccines Product 038,Vaccines,Standard,1,19,113.22,153.69,9094,20
+PRD-0039,Cardiovascular Product 039,Cardiovascular,Critical,0,18,60.98,86.68,24706,35
+PRD-0040,Cardiovascular Product 040,Cardiovascular,Critical,0,28,131.51,307.87,11908,20
+PRD-0041,Vaccines Product 041,Vaccines,Standard,1,20,99.1,214.89,1155,32
+PRD-0042,Anesthetics Product 042,Anesthetics,Standard,0,32,107.16,140.58,23343,33
+PRD-0043,Diabetes Product 043,Diabetes,Critical,0,29,63.96,146.04,9365,32
+PRD-0044,Cardiovascular Product 044,Cardiovascular,Essential,0,26,79.24,154.92,16345,35
+PRD-0045,Emergency Medicine Product 045,Emergency Medicine,Critical,1,14,33.42,68.77,19676,20
+PRD-0046,Emergency Medicine Product 046,Emergency Medicine,Critical,0,44,72.46,95.96,9161,21
+PRD-0047,Respiratory Product 047,Respiratory,Standard,1,33,102.57,140.93,10954,21
+PRD-0048,Cardiovascular Product 048,Cardiovascular,Critical,1,27,21.93,36.2,9251,26
+PRD-0049,Oncology Product 049,Oncology,Essential,0,14,41.19,62.06,20227,42
+PRD-0050,Antibiotics Product 050,Antibiotics,Standard,1,46,17.9,36.24,10776,18
+PRD-0051,Cardiovascular Product 051,Cardiovascular,Essential,0,43,123.33,307.81,11622,16
+PRD-0052,Oncology Product 052,Oncology,Essential,0,26,142.4,321.5,23199,20
+PRD-0053,Emergency Medicine Product 053,Emergency Medicine,Critical,0,48,75.06,129.55,20327,27
+PRD-0054,Anesthetics Product 054,Anesthetics,Standard,1,33,49.52,68.29,20165,41
+PRD-0055,Antibiotics Product 055,Antibiotics,Essential,0,33,62.48,127.55,10097,43
+PRD-0056,Emergency Medicine Product 056,Emergency Medicine,Essential,0,46,50.73,99.43,10209,29
+PRD-0057,Oncology Product 057,Oncology,Essential,0,36,49.47,85.25,13771,17
+PRD-0058,Diabetes Product 058,Diabetes,Standard,0,18,59.59,116.4,19196,38
+PRD-0059,Neurology Product 059,Neurology,Essential,0,21,139.27,290.54,24817,16
+PRD-0060,Vaccines Product 060,Vaccines,Critical,1,46,60.09,118.6,24494,15

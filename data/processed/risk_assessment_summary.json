@@ -1,0 +1,45 @@
+{
+    "project": "CHENQO PharmaRisk Intelligence",
+    "framework": "Pharmaceutical Supply Chain Vulnerability Index",
+    "framework_abbreviation": "PSCVI",
+    "model_version": "1.0",
+    "data_classification": "Synthetic",
+    "enterprise_risk_score": 43.76,
+    "enterprise_risk_level": "Moderate",
+    "suppliers_assessed": 120,
+    "products_assessed": 60,
+    "countries_assessed": 12,
+    "average_supplier_risk": 36.99,
+    "average_product_risk": 45.01,
+    "high_or_critical_suppliers": 9,
+    "high_or_critical_products": 19,
+    "products_below_safety_stock": 50,
+    "products_stocked_out": 17,
+    "highest_risk_supplier": {
+        "supplier_id": "SUP-0092",
+        "risk_score": 56.09
+    },
+    "highest_risk_product": {
+        "product_id": "PRD-0045",
+        "product_name": "Emergency Medicine Product 045",
+        "risk_score": 71.14
+    },
+    "supplier_weights": {
+        "delivery_risk": 0.25,
+        "geographic_risk": 0.2,
+        "compliance_risk": 0.2,
+        "financial_risk": 0.15,
+        "quality_risk": 0.1,
+        "lead_time_risk": 0.1
+    },
+    "product_weights": {
+        "supplier_risk": 0.3,
+        "concentration_risk": 0.2,
+        "inventory_risk": 0.25,
+        "criticality_risk": 0.15,
+        "cold_chain_risk": 0.1
+    },
+    "validation_controls": 20,
+    "validation_passed": 20,
+    "final_status": "PASS"
+}

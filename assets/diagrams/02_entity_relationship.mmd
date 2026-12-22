@@ -1,0 +1,99 @@
+
+erDiagram
+
+    COUNTRIES ||--o{ SUPPLIERS : hosts
+    COUNTRIES ||--o{ SHIPMENTS : originates
+    COUNTRIES ||--o{ SHIPMENTS : receives
+
+    SUPPLIERS ||--o{ SUPPLY_CONTRACTS : maintains
+    PRODUCTS ||--o{ SUPPLY_CONTRACTS : covered_by
+
+    SUPPLY_CONTRACTS ||--o{ SHIPMENTS : governs
+    SUPPLIERS ||--o{ SHIPMENTS : dispatches
+    PRODUCTS ||--o{ SHIPMENTS : transported_in
+    PRODUCTS ||--o{ INVENTORY : monitored_in
+
+    COUNTRIES {
+        string country_code PK
+        string country_name
+        string region
+        float geopolitical_risk
+        float logistics_risk
+        float regulatory_risk
+        float country_risk_score
+    }
+
+    SUPPLIERS {
+        string supplier_id PK
+        string supplier_name
+        string country_code FK
+        string supplier_type
+        int years_in_operation
+        int annual_capacity_units
+        float on_time_delivery_rate
+        float quality_acceptance_rate
+        float financial_stability_score
+        float compliance_score
+        float average_lead_time_days
+        boolean cold_chain_capable
+    }
+
+    PRODUCTS {
+        string product_id PK
+        string product_name
+        string therapeutic_category
+        string criticality
+        boolean cold_chain_required
+        int shelf_life_months
+        float unit_cost_usd
+        float unit_selling_price_usd
+        int monthly_demand_units
+        int safety_stock_days
+    }
+
+    SUPPLY_CONTRACTS {
+        string contract_id PK
+        string product_id FK
+        string supplier_id FK
+        float allocation_share
+        float contract_unit_cost_usd
+        date contract_start_date
+        date contract_end_date
+        string contract_status
+    }
+
+    SHIPMENTS {
+        string shipment_id PK
+        string contract_id FK
+        string supplier_id FK
+        string product_id FK
+        string origin_country FK
+        string destination_country FK
+        date order_date
+        date expected_delivery_date
+        date actual_delivery_date
+        string transport_mode
+        int planned_lead_time_days
+        int actual_lead_time_days
+        int delay_days
+        int ordered_units
+        int received_units
+        float shipment_value_usd
+        float freight_cost_usd
+        boolean disruption_flag
+        string disruption_reason
+    }
+
+    INVENTORY {
+        string inventory_id PK
+        string product_id FK
+        date month
+        int opening_stock_units
+        int replenishment_units
+        int demand_units
+        int fulfilled_units
+        int shortage_units
+        int closing_stock_units
+        float days_of_inventory
+        float inventory_value_usd
+    }

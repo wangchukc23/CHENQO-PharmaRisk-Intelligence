@@ -1,0 +1,183 @@
+
+/* ==========================================================
+   CHENQO PHARMARISK INTELLIGENCE
+   Enterprise Application Design System
+   Version 1.0
+   Turning Data into Tomorrow
+   ========================================================== */
+
+
+/* 1. APPLICATION BACKGROUND */
+
+.stApp {
+    background-color: #F1F5F9;
+}
+
+.block-container {
+    max-width: 1600px;
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+}
+
+
+/* 2. NAVIGATION SIDEBAR */
+
+[data-testid="stSidebar"] {
+    background-color: #102B40;
+    border-right: 1px solid #234459;
+}
+
+[data-testid="stSidebar"] p,
+[data-testid="stSidebar"] label,
+[data-testid="stSidebar"] h1,
+[data-testid="stSidebar"] h2,
+[data-testid="stSidebar"] h3 {
+    color: #FFFFFF;
+}
+
+[data-testid="stSidebar"] hr {
+    border-color: #355368;
+}
+
+[data-testid="stSidebar"] [role="radiogroup"] {
+    gap: 10px;
+}
+
+
+/* 3. CORPORATE BRANDING */
+
+.brand-panel {
+    padding: 20px 0 15px 0;
+}
+
+.brand-name {
+    color: #FFFFFF;
+    font-size: 32px;
+    font-weight: 800;
+    letter-spacing: 4px;
+}
+
+.brand-subtitle {
+    color: #2DD4BF;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.4px;
+}
+
+.brand-tagline {
+    color: #94A3B8;
+    font-size: 12px;
+    margin-top: 10px;
+}
+
+
+/* 4. PAGE HEADINGS */
+
+.page-header {
+    background: linear-gradient(
+        110deg,
+        #0B2034,
+        #164B5D
+    );
+    border-radius: 12px;
+    padding: 28px 32px;
+    margin-bottom: 24px;
+}
+
+.page-header h1 {
+    color: #FFFFFF;
+    font-size: 30px;
+    font-weight: 700;
+    margin: 0;
+    padding: 0;
+}
+
+.page-header p {
+    color: #CBD5E1;
+    font-size: 14px;
+    margin: 8px 0 0 0;
+}
+
+
+/* 5. KPI CARDS */
+
+[data-testid="stMetric"] {
+    background-color: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    border-left: 4px solid #168B91;
+    border-radius: 10px;
+    padding: 18px;
+    box-shadow: 0 2px 8px rgba(15,23,42,0.04);
+}
+
+[data-testid="stMetricValue"] {
+    color: #102B40;
+    font-weight: 700;
+}
+
+[data-testid="stMetricLabel"] {
+    color: #64748B;
+}
+
+
+/* 6. SECTION HEADINGS */
+
+.section-label {
+    color: #168B91;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+    margin-top: 15px;
+    margin-bottom: 12px;
+}
+
+
+/* 7. APPLICATION STATUS */
+
+.status-panel {
+    background-color: #173D4C;
+    color: #2DD4BF;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+
+/* 8. CHARTS AND TABLES */
+
+[data-testid="stPlotlyChart"] {
+    background-color: #FFFFFF;
+    border-radius: 10px;
+}
+
+[data-testid="stDataFrame"] {
+    border-radius: 8px;
+}
+
+
+/* 9. BUTTONS */
+
+.stButton > button,
+.stDownloadButton > button {
+    border-radius: 7px;
+    font-weight: 600;
+}
+
+
+/* 10. NAVIGATION TABS */
+
+.stTabs [data-baseweb="tab-list"] {
+    gap: 20px;
+}
+
+.stTabs [data-baseweb="tab"] {
+    font-weight: 600;
+}
+
+
+/* 11. DEFAULT FOOTER */
+
+footer {
+    visibility: hidden;
+}

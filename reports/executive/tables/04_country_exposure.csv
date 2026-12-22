@@ -1,0 +1,13 @@
+country_code,country_name,region,geopolitical_risk,logistics_risk,regulatory_risk,country_risk_score,supplier_count,shipment_count,disrupted_shipments,disruption_rate_pct,average_delay_days,shipment_value_usd,procurement_exposure_pct
+IND,India,Asia,45,38,35,40.05,27,3825,790.0,20.65,3.86,784775345.24,26.73
+USA,United States,North America,18,15,20,17.45,24,2859,512.0,17.91,3.52,563540904.14,19.2
+CHN,China,Asia,65,48,42,53.3,19,2039,415.0,20.35,3.74,428356801.08,14.59
+KOR,South Korea,Asia,28,20,18,22.7,8,1193,195.0,16.35,3.2,215102553.37,7.33
+CHE,Switzerland,Europe,10,10,12,10.5,13,977,142.0,14.53,2.8,191585770.72,6.53
+DEU,Germany,Europe,15,12,18,14.7,5,1095,167.0,15.25,3.24,185747728.4,6.33
+SGP,Singapore,Asia,15,12,10,12.7,3,657,111.0,16.89,3.33,133209148.42,4.54
+BRA,Brazil,South America,42,45,38,42.05,7,732,151.0,20.63,3.93,114961286.1,3.92
+JPN,Japan,Asia,18,20,15,17.95,6,509,63.0,12.38,2.7,104865299.72,3.57
+IRL,Ireland,Europe,12,15,14,13.55,4,602,89.0,14.78,3.05,86508024.72,2.95
+MEX,Mexico,North America,48,42,40,43.9,1,254,40.0,15.75,3.41,71397058.56,2.43
+CAN,Canada,North America,12,14,15,13.45,3,258,31.0,12.02,2.56,55611088.3,1.89

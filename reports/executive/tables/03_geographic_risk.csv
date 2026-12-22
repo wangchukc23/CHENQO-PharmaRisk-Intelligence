@@ -1,0 +1,13 @@
+country_code,country_name,region,supplier_count,average_supplier_risk,maximum_supplier_risk,shipment_value_usd,risk_adjusted_procurement_value_usd,country_supplier_risk_level,procurement_share_pct
+IND,India,Asia,27,38.09,56.09,784775345.24,290222050.21,Moderate,26.73
+USA,United States,North America,24,33.32,44.33,563540904.14,192067837.12,Moderate,19.2
+CHN,China,Asia,19,38.89,54.52,428356801.08,165063008.11,Moderate,14.59
+KOR,South Korea,Asia,8,39.87,53.36,215102553.37,80018092.74,Moderate,7.33
+CHE,Switzerland,Europe,13,35.18,51.83,191585770.72,69381983.76,Moderate,6.53
+DEU,Germany,Europe,5,37.26,51.03,185747728.4,71966448.72,Moderate,6.33
+SGP,Singapore,Asia,3,42.19,45.34,133209148.42,55694691.94,Moderate,4.54
+BRA,Brazil,South America,7,40.29,45.29,114961286.1,46054440.86,Moderate,3.92
+JPN,Japan,Asia,6,36.51,39.97,104865299.72,37009688.21,Moderate,3.57
+IRL,Ireland,Europe,4,36.3,45.62,86508024.72,38704237.95,Moderate,2.95
+MEX,Mexico,North America,1,45.73,45.73,71397058.56,32649874.88,Moderate,2.43
+CAN,Canada,North America,3,30.32,36.49,55611088.3,16958901.48,Moderate,1.89

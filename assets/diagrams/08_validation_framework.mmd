@@ -1,0 +1,97 @@
+﻿flowchart TD
+
+    subgraph SOURCE["01 - VALIDATION SCOPE"]
+        A["Synthetic Source Datasets"]
+        B["DuckDB Database and SQL Views"]
+        C["Analytical Engines"]
+        D["Predictive Machine Learning Models"]
+        E["Streamlit Dashboard Application"]
+    end
+
+    subgraph PIPELINE["02 - PIPELINE VALIDATION"]
+        F["Data Generation - 30 Controls"]
+        G["Database Construction - 37 Controls"]
+        H["Risk Assessment - 20 Controls"]
+        I["Disruption Simulation - 208 Controls"]
+        J["Predictive Analytics - 33 Controls"]
+
+        K["328 Pipeline Controls Passed"]
+
+        F & G & H & I & J --> K
+    end
+
+    subgraph INDEPENDENT["03 - INDEPENDENT PYTEST VALIDATION"]
+        L["Data Integrity - 37 Tests"]
+        M["Risk Engine - 24 Tests"]
+        N["Simulation Engine - 19 Tests"]
+        O["Predictive Engine - 18 Tests"]
+        P["Financial Decisions - 17 Tests"]
+
+        Q["115 Independent Tests Passed"]
+
+        L & M & N & O & P --> Q
+    end
+
+    subgraph INTEGRATION["04 - DASHBOARD INTEGRATION VALIDATION"]
+        R["Required File Verification"]
+        S["Python Syntax and Import Checks"]
+        T["Database and Analytical Reconciliation"]
+        U["Dashboard Rendering Tests"]
+        V["Interactive Component Testing"]
+        W["Source File Integrity Verification"]
+
+        X["Integration Acceptance Pending"]
+
+        R & S & T & U & V & W --> X
+    end
+
+    subgraph EVIDENCE["05 - VALIDATION EVIDENCE"]
+        Y["Pipeline Validation CSV Reports"]
+        Z["Independent Pytest Results"]
+        AA["Dashboard Integration Reports"]
+        AB["Validation Summary Documentation"]
+    end
+
+    subgraph RELEASE["06 - RELEASE READINESS"]
+        AC["443 Recorded Successful Checks"]
+        AD["Review Warnings and Outstanding Controls"]
+        AE{"Release Acceptance Criteria Met"}
+        AF["GitHub Publication Readiness"]
+        AG["Investigate and Correct Outstanding Issues"]
+    end
+
+    A --> F & L
+    B --> G & L
+    C --> H & I & M & N & P
+    D --> J & O
+    E --> R & S & T & U & V & W
+
+    K --> Y
+    Q --> Z
+    X --> AA
+
+    Y & Z & AA --> AB
+
+    K & Q --> AC
+    AC & X & AB --> AD
+    AD --> AE
+
+    AE -->|Yes| AF
+    AE -->|No| AG
+
+    classDef source fill:#E0F2FE,stroke:#0369A1,color:#102B40
+    classDef validation fill:#DBEAFE,stroke:#2563EB,color:#102B40
+    classDef passed fill:#DCFCE7,stroke:#16A34A,color:#166534
+    classDef pending fill:#FEF3C7,stroke:#D4A017,color:#92400E
+    classDef evidence fill:#F1F5F9,stroke:#64748B,color:#102B40
+    classDef decision fill:#102B40,stroke:#168B91,color:#FFFFFF
+    classDef failure fill:#FEE2E2,stroke:#DC2626,color:#991B1B
+
+    class A,B,C,D,E source
+    class F,G,H,I,J,L,M,N,O,P validation
+    class K,Q,AC passed
+    class R,S,T,U,V,W validation
+    class X,AD pending
+    class Y,Z,AA,AB evidence
+    class AE,AF decision
+    class AG failure
