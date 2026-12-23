@@ -6,6 +6,8 @@
 
 **Turning Data into Tomorrow**
 
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Launch_Application-168B91?style=for-the-badge)](https://chenqo-pharmarisk-intelligence.onrender.com/)
+
 ![Python](https://img.shields.io/badge/Python-3.13-3776AB?logo=python&logoColor=white)
 ![DuckDB](https://img.shields.io/badge/DuckDB-Analytics-FFF000?logo=duckdb&logoColor=black)
 ![Streamlit](https://img.shields.io/badge/Streamlit-Dashboard-FF4B4B?logo=streamlit&logoColor=white)
@@ -787,6 +789,8 @@ Research and professional interests include:
 ## CHENQO
 
 **Turning Data into Tomorrow**
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Launch_Application-168B91?style=for-the-badge)](https://chenqo-pharmarisk-intelligence.onrender.com/)
 
 Transforming data into actionable intelligence through mathematics, analytics, and technology.
 
